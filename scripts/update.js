@@ -1,4 +1,4 @@
-// Builds arsenal.json (last result + next fixture) from TheSportsDB's free API.
+// Builds chelsea.json (last result + next fixture) from TheSportsDB's free API.
 // The free "last result" feed for a team can lag by days, so this script
 // remembers every upcoming match it sees (state.json) and, once kick-off has
 // passed, looks up that exact match for its final score.
@@ -7,12 +7,12 @@
 const fs = require("fs");
 const path = require("path");
 
-const TEAM_ID = process.env.TEAM_ID || "133604"; // Arsenal on TheSportsDB
-const TZ = process.env.FEED_TZ || "Asia/Kuala_Lumpur";
+const TEAM_ID = process.env.TEAM_ID || "133610"; // Chelsea on TheSportsDB
+const TZ = process.env.FEED_TZ || "America/Indiana/Indianapolis";
 const API = "https://www.thesportsdb.com/api/v1/json/123/";
 const root = path.join(__dirname, "..");
 const statePath = path.join(root, "state.json");
-const outPath = path.join(root, "arsenal.json");
+const outPath = path.join(root, "chelsea.json");
 const FINISHED = new Set(["FT", "AET", "PEN", "Match Finished", "After Extra Time", "After Penalties"]);
 
 const fetchJson = async (p) => {
@@ -21,7 +21,7 @@ const fetchJson = async (p) => {
   return res.json();
 };
 const asUtc = (e) => new Date((e.strTimestamp || `${e.dateEvent}T${e.strTime || "00:00:00"}`).replace(/Z?$/, "Z"));
-const fmt = (d, opts) => new Intl.DateTimeFormat("en-GB", { timeZone: TZ, ...opts }).format(d);
+const fmt = (d, opts) => new Intl.DateTimeFormat("en-US", { timeZone: TZ, ...opts }).format(d);
 const isDone = (e) => FINISHED.has(e.strStatus) || (e.intHomeScore != null && e.intAwayScore != null && asUtc(e) < Date.now() - 2.5 * 3600e3);
 
 async function main() {
@@ -72,11 +72,11 @@ async function main() {
       league: next.strLeague,
       venue: next.strVenue,
       date: fmt(asUtc(next), { day: "2-digit", month: "2-digit", year: "numeric" }),
-      time: fmt(asUtc(next), { hour: "2-digit", minute: "2-digit", hour12: false }),
+      time: fmt(asUtc(next), { hour: "numeric", minute: "2-digit", hour12: true, timeZoneName: "short" }),
       day: fmt(asUtc(next), { weekday: "short" })
     },
     timezone: TZ,
-    updated: fmt(new Date(), { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false })
+    updated: fmt(new Date(), { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true })
   };
 
   // Keep the previous values if the API returned nothing this time
