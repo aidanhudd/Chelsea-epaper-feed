@@ -10,15 +10,15 @@
     "date": "28/12/2026"
   },
   "next": {
-    "event": "Crystal Palace vs Arsenal",
-    "home": "Crystal Palace",
+    "event": "Fulham vs Arsenal",
+    "home": "Fulham",
     "away": "Arsenal",
     "league": "English Premier League",
-    "venue": "Selhurst Park",
-    "date": "28/12/2026",
-    "time": "03:00",
-    "day": "Mon"
+    "venue": "Craven Cottage",
+    "date": "31/12/2026",
+    "time": "03:30",
+    "day": "Thu"
   },
   "timezone": "Asia/Kuala_Lumpur",
-  "updated": "28/12, 07:51"
+  "updated": "28/12, 14:29"
 }
