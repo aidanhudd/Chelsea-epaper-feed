@@ -1,9 +1,18 @@
-name: Update Arsenal feed
+name: Update Chelsea feed
 
 on:
   schedule:
     - cron: "17 */2 * * *"   # every 2 hours
   workflow_dispatch:          # run by hand from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-feed.yml'
+      - 'scripts/update.js'
+
+env:
+  TEAM_ID: "133610"
+  FEED_TZ: "America/Indiana/Indianapolis"
 
 permissions:
   contents: write
@@ -20,12 +29,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Build arsenal.json
+      - name: Build chelsea.json
         run: node scripts/update.js
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add arsenal.json state.json
-          git diff --cached --quiet || git commit -m "Update feed $(TZ=Asia/Kuala_Lumpur date '+%F %H:%M')"
+          git add chelsea.json state.json
+          git diff --cached --quiet || git commit -m "Update feed $(TZ=America/Indiana/Indianapolis date '+%F %H:%M')"
           git push
