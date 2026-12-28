@@ -9,6 +9,7 @@ on:
     paths:
       - '.github/workflows/update-feed.yml'
       - 'scripts/update.js'
+      - 'scripts/render-widget.js'
 
 env:
   TEAM_ID: "133610"
@@ -31,6 +32,8 @@ jobs:
           node-version: 20
       - name: Build chelsea.json
         run: node scripts/update.js
+      - name: Render Chelsea widget
+        run: node scripts/render-widget.js
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
@@ -38,3 +41,21 @@ jobs:
           git add chelsea.json state.json
           git diff --cached --quiet || git commit -m "Update feed $(TZ=America/Indiana/Indianapolis date '+%F %H:%M')"
           git push
+      - name: Upload widget for GitHub Pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: widget-site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Chelsea widget to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
