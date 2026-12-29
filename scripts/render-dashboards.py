@@ -153,6 +153,12 @@ try:
     cache=json.loads(CACHE.read_text())
     if not isinstance(cache,dict): cache={}
 except (OSError,ValueError): cache={}
+# On migration, treat the formerly pinned headlines as the previous edition.
+if "_news_rotation" not in cache:
+    cache["_news_rotation"]={
+        key:[clean(item.get("title")).casefold() for item in cache.get(key,{}).get("data",[])[:(2 if key in ("technology","business") else 1)] if item.get("title")]
+        for key in NEWS_SOURCES
+    }
 failed_sources = set()
 with ThreadPoolExecutor(max_workers=8) as pool:
     jobs={k:pool.submit(load,k) for k in (NEWS_SOURCES if NEWS_ONLY else SOURCES)}
@@ -250,20 +256,56 @@ def render_news():
         link=safe_url(item.get("url"))
         headline=f'<a href="{h(link)}">{title}</a>' if link else title
         return f'<div class="article"><div class="byline">{h(tag)} · {h(item["source"])}{(" · "+h(tim)) if tim else ""}</div><div class="headline">{headline}</div></div>'
-    def first(k,i=0):
-        items=data(k,[]);return items[i] if len(items)>i else None
+    # Each successful edition advances the rotation, even if a feed is unchanged.
+    # Prefer unseen items, then the least recently displayed items. Feed order
+    # breaks ties so newly published stories get priority.
+    previous=cache.get("_news_rotation",{})
+    if not isinstance(previous,dict): previous={}
+    rotation={}
+    used=set()
+    def identity(item):
+        return clean(item.get("title")).casefold()
+    def pick(key,count=1):
+        items=[]
+        keys=set()
+        for item in data(key,[])[:6]:
+            ident=identity(item)
+            if ident and ident not in keys:
+                items.append(item)
+                keys.add(ident)
+        history=previous.get(key,[])
+        if not isinstance(history,list): history=[]
+        history=[ident for ident in history if ident in keys]
+        rank={ident:i for i,ident in enumerate(history)}
+        ordered=sorted(items,key=lambda item:rank.get(identity(item),-1))
+        # Avoid repeated stories across categories when alternatives exist.
+        chosen=[]
+        for item in sorted(ordered,key=lambda item:identity(item) in used):
+            ident=identity(item)
+            chosen.append(item)
+            used.add(ident)
+            if ident in history: history.remove(ident)
+            history.append(ident)
+            if len(chosen)==count: break
+        rotation[key]=history
+        return chosen+[None]*(count-len(chosen))
     def block(title,articles):
         return f'<section><h2>{h(title)}</h2>{"".join(article(i,t) for i,t in articles)}</section>'
     sections=[
-        block("WORLD & U.S.",[(first("world"),"WORLD"),(first("us"),"U.S. & CANADA")]),
-        block("FOOTBALL",[(first("chelsea"),"CHELSEA"),(first("football"),"FOOTBALL")]),
-        block("TECHNOLOGY",[(first("technology"),"TECH"),(first("technology",1),"TECH")]),
-        block("BUSINESS & ECONOMY",[(first("business"),"BUSINESS"),(first("business",1),"BUSINESS")])]
+        block("WORLD & U.S.",[(pick("world")[0],"WORLD"),(pick("us")[0],"U.S. & CANADA")]),
+        block("FOOTBALL",[(pick("chelsea")[0],"CHELSEA"),(pick("football")[0],"FOOTBALL")]),
+        block("TECHNOLOGY",[(item,"TECH") for item in pick("technology",2)]),
+        block("BUSINESS & ECONOMY",[(item,"BUSINESS") for item in pick("business",2)])]
+    status=source_state(NEWS_SOURCES)
+    refreshed="Refreshed " + LOCAL.strftime("%-I:%M %p %Z")
+    if not status.startswith("Updated "): refreshed+=" · "+status
     css="""
 main{padding:11px 16px}header{height:76px;border-top:3px solid black;border-bottom:3px double black;text-align:center;position:relative}h1{font-family:Georgia,'Times New Roman',serif;font-size:43px;letter-spacing:-1.8px;margin:0;line-height:1.13}header .date{font-size:13px;letter-spacing:1.5px;font-weight:bold;text-transform:uppercase;margin-top:3px}.grid{height:356px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:9px 13px;padding:9px 0}.grid section{min-width:0;overflow:hidden}.grid section:nth-child(odd){padding-right:11px;border-right:1px solid #000}h2{font-size:15px;letter-spacing:1.15px;background:black;color:white;padding:5px 7px;margin:0 0 5px}.article{padding:4px 0 5px;min-height:65px;border-bottom:1px solid #888}.article:last-child{border-bottom:0}.byline{font-size:10.5px;font-weight:700;letter-spacing:.25px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;line-height:1.15}.headline{font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.08;font-weight:bold;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}footer{border-top:2px solid #000;padding-top:5px;font-size:11px;display:flex;justify-content:space-between;font-weight:600}
 """
-    body=f'<header><h1>The Daily Brief</h1><div class="date">{h(LOCAL.strftime("%A, %B %-d, %Y"))} · INDIANA EDITION</div></header><div class="grid">{"".join(sections)}</div><footer><span>BBC NEWS · ESPN · Public headlines only</span><span>{h(source_state(["world","us","chelsea","football","technology","business"]))}</span></footer>'
+    body=f'<header><h1>The Daily Brief</h1><div class="date">{h(LOCAL.strftime("%A, %B %-d, %Y"))} · INDIANA EDITION</div></header><div class="grid">{"".join(sections)}</div><footer><span>BBC NEWS · ESPN · Public headlines only</span><span>{h(refreshed)}</span></footer>'
     save("news",page("The Daily Brief",css,body))
+    cache["_news_rotation"]=rotation
+    CACHE.write_text(json.dumps(cache,ensure_ascii=False,indent=2)+"\n")
 renderers = (("news",render_news),) if NEWS_ONLY else (("match-centre",render_match),("news",render_news))
 for name,renderer in renderers:
     try: renderer();print(f"{name}: generated",flush=True)
