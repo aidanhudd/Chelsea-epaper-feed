@@ -1,0 +1,1175 @@
+{
+  "standings": {
+    "data": [
+      {
+        "id": "359",
+        "team": "Arsenal",
+        "rank": 1,
+        "points": 38,
+        "gamesPlayed": 17,
+        "pointDifferential": 14,
+        "wins": 11,
+        "ties": 5,
+        "losses": 1
+      },
+      {
+        "id": "382",
+        "team": "Manchester City",
+        "rank": 2,
+        "points": 34,
+        "gamesPlayed": 17,
+        "pointDifferential": 12,
+        "wins": 10,
+        "ties": 4,
+        "losses": 3
+      },
+      {
+        "id": "331",
+        "team": "Brighton & Hove Albion",
+        "rank": 3,
+        "points": 33,
+        "gamesPlayed": 17,
+        "pointDifferential": 25,
+        "wins": 10,
+        "ties": 3,
+        "losses": 4
+      },
+      {
+        "id": "364",
+        "team": "Liverpool",
+        "rank": 4,
+        "points": 30,
+        "gamesPlayed": 17,
+        "pointDifferential": 7,
+        "wins": 8,
+        "ties": 6,
+        "losses": 3
+      },
+      {
+        "id": "362",
+        "team": "Aston Villa",
+        "rank": 5,
+        "points": 28,
+        "gamesPlayed": 17,
+        "pointDifferential": 8,
+        "wins": 7,
+        "ties": 7,
+        "losses": 3
+      },
+      {
+        "id": "357",
+        "team": "Leeds United",
+        "rank": 6,
+        "points": 27,
+        "gamesPlayed": 17,
+        "pointDifferential": 8,
+        "wins": 7,
+        "ties": 6,
+        "losses": 4
+      },
+      {
+        "id": "337",
+        "team": "Brentford",
+        "rank": 7,
+        "points": 26,
+        "gamesPlayed": 17,
+        "pointDifferential": 12,
+        "wins": 6,
+        "ties": 8,
+        "losses": 3
+      },
+      {
+        "id": "363",
+        "team": "Chelsea",
+        "rank": 8,
+        "points": 26,
+        "gamesPlayed": 17,
+        "pointDifferential": 3,
+        "wins": 8,
+        "ties": 2,
+        "losses": 7
+      },
+      {
+        "id": "306",
+        "team": "Hull City",
+        "rank": 9,
+        "points": 25,
+        "gamesPlayed": 17,
+        "pointDifferential": 6,
+        "wins": 6,
+        "ties": 7,
+        "losses": 4
+      },
+      {
+        "id": "361",
+        "team": "Newcastle United",
+        "rank": 10,
+        "points": 25,
+        "gamesPlayed": 17,
+        "pointDifferential": 3,
+        "wins": 7,
+        "ties": 4,
+        "losses": 6
+      },
+      {
+        "id": "367",
+        "team": "Tottenham Hotspur",
+        "rank": 11,
+        "points": 23,
+        "gamesPlayed": 17,
+        "pointDifferential": 1,
+        "wins": 6,
+        "ties": 5,
+        "losses": 6
+      },
+      {
+        "id": "349",
+        "team": "AFC Bournemouth",
+        "rank": 12,
+        "points": 23,
+        "gamesPlayed": 17,
+        "pointDifferential": -1,
+        "wins": 6,
+        "ties": 5,
+        "losses": 6
+      },
+      {
+        "id": "393",
+        "team": "Nottingham Forest",
+        "rank": 13,
+        "points": 18,
+        "gamesPlayed": 17,
+        "pointDifferential": -6,
+        "wins": 4,
+        "ties": 6,
+        "losses": 7
+      },
+      {
+        "id": "368",
+        "team": "Everton",
+        "rank": 14,
+        "points": 18,
+        "gamesPlayed": 17,
+        "pointDifferential": -7,
+        "wins": 4,
+        "ties": 6,
+        "losses": 7
+      },
+      {
+        "id": "366",
+        "team": "Sunderland",
+        "rank": 15,
+        "points": 17,
+        "gamesPlayed": 17,
+        "pointDifferential": -9,
+        "wins": 4,
+        "ties": 5,
+        "losses": 8
+      },
+      {
+        "id": "388",
+        "team": "Coventry City",
+        "rank": 16,
+        "points": 16,
+        "gamesPlayed": 17,
+        "pointDifferential": -19,
+        "wins": 5,
+        "ties": 1,
+        "losses": 11
+      },
+      {
+        "id": "360",
+        "team": "Manchester United",
+        "rank": 17,
+        "points": 14,
+        "gamesPlayed": 17,
+        "pointDifferential": -12,
+        "wins": 3,
+        "ties": 5,
+        "losses": 9
+      },
+      {
+        "id": "370",
+        "team": "Fulham",
+        "rank": 18,
+        "points": 13,
+        "gamesPlayed": 17,
+        "pointDifferential": -12,
+        "wins": 2,
+        "ties": 7,
+        "losses": 8
+      },
+      {
+        "id": "384",
+        "team": "Crystal Palace",
+        "rank": 19,
+        "points": 13,
+        "gamesPlayed": 17,
+        "pointDifferential": -16,
+        "wins": 3,
+        "ties": 4,
+        "losses": 10
+      },
+      {
+        "id": "373",
+        "team": "Ipswich Town",
+        "rank": 20,
+        "points": 13,
+        "gamesPlayed": 17,
+        "pointDifferential": -17,
+        "wins": 3,
+        "ties": 4,
+        "losses": 10
+      }
+    ],
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "results": {
+    "data": [
+      {
+        "date": "2026-12-27T14:00Z",
+        "timeValid": true,
+        "opponent": "Coventry City",
+        "home": false,
+        "score": 3,
+        "oppScore": 1,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Coventry Building Society Arena"
+      },
+      {
+        "date": "2026-12-21T20:00Z",
+        "timeValid": true,
+        "opponent": "Aston Villa",
+        "home": true,
+        "score": 0,
+        "oppScore": 2,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": true,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-12-12T17:30Z",
+        "timeValid": true,
+        "opponent": "Manchester City",
+        "home": false,
+        "score": 3,
+        "oppScore": 3,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Etihad Stadium"
+      },
+      {
+        "date": "2026-12-05T12:30Z",
+        "timeValid": true,
+        "opponent": "Liverpool",
+        "home": true,
+        "score": 3,
+        "oppScore": 0,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-12-02T19:30Z",
+        "timeValid": true,
+        "opponent": "Crystal Palace",
+        "home": true,
+        "score": 2,
+        "oppScore": 1,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-11-27T20:00Z",
+        "timeValid": true,
+        "opponent": "Nottingham Forest",
+        "home": false,
+        "score": 2,
+        "oppScore": 3,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": true,
+        "league": "English Premier League",
+        "venue": "The City Ground"
+      },
+      {
+        "date": "2026-11-21T15:00Z",
+        "timeValid": true,
+        "opponent": "Leeds United",
+        "home": true,
+        "score": 1,
+        "oppScore": 4,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": true,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-11-08T14:00Z",
+        "timeValid": true,
+        "opponent": "Sunderland",
+        "home": false,
+        "score": 0,
+        "oppScore": 1,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": true,
+        "league": "English Premier League",
+        "venue": "Stadium of Light"
+      },
+      {
+        "date": "2026-10-31T12:30Z",
+        "timeValid": true,
+        "opponent": "Manchester United",
+        "home": true,
+        "score": 2,
+        "oppScore": 0,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-10-28T20:00Z",
+        "timeValid": true,
+        "opponent": "Liverpool",
+        "home": false,
+        "score": 1,
+        "oppScore": 1,
+        "completed": true,
+        "status": "STATUS_FINAL_PEN",
+        "winner": false,
+        "oppWinner": true,
+        "league": "English Carabao Cup",
+        "venue": "Anfield"
+      },
+      {
+        "date": "2026-10-24T16:30Z",
+        "timeValid": true,
+        "opponent": "Tottenham Hotspur",
+        "home": true,
+        "score": 0,
+        "oppScore": 2,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": true,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-10-17T11:30Z",
+        "timeValid": true,
+        "opponent": "Everton",
+        "home": false,
+        "score": 2,
+        "oppScore": 0,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Hill Dickinson Stadium"
+      },
+      {
+        "date": "2026-10-10T14:00Z",
+        "timeValid": true,
+        "opponent": "AFC Bournemouth",
+        "home": true,
+        "score": 5,
+        "oppScore": 1,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-09-18T19:00Z",
+        "timeValid": true,
+        "opponent": "Brentford",
+        "home": false,
+        "score": 0,
+        "oppScore": 3,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": true,
+        "league": "English Premier League",
+        "venue": "Gtech Community Stadium"
+      },
+      {
+        "date": "2026-09-12T14:00Z",
+        "timeValid": true,
+        "opponent": "Hull City",
+        "home": true,
+        "score": 2,
+        "oppScore": 2,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-09-09T19:15Z",
+        "timeValid": true,
+        "opponent": "Leeds United",
+        "home": true,
+        "score": 6,
+        "oppScore": 3,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Carabao Cup",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-09-06T15:30Z",
+        "timeValid": true,
+        "opponent": "Arsenal",
+        "home": false,
+        "score": 1,
+        "oppScore": 2,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": true,
+        "league": "English Premier League",
+        "venue": "Emirates Stadium"
+      },
+      {
+        "date": "2026-08-30T13:00Z",
+        "timeValid": true,
+        "opponent": "Brighton & Hove Albion",
+        "home": true,
+        "score": 4,
+        "oppScore": 3,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-08-27T18:30Z",
+        "timeValid": true,
+        "opponent": "Luton Town",
+        "home": true,
+        "score": 2,
+        "oppScore": 0,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Carabao Cup",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-08-24T19:00Z",
+        "timeValid": true,
+        "opponent": "Fulham",
+        "home": false,
+        "score": 3,
+        "oppScore": 2,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Craven Cottage"
+      },
+      {
+        "date": "2026-08-15T13:00Z",
+        "timeValid": true,
+        "opponent": "Real Sociedad",
+        "home": true,
+        "score": 3,
+        "oppScore": 1,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "Club Friendly",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2026-08-09T12:00Z",
+        "timeValid": true,
+        "opponent": "Johor Darul Ta'zim",
+        "home": false,
+        "score": 3,
+        "oppScore": 3,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": false,
+        "league": "Club Friendly",
+        "venue": "Sultan Ibrahim Stadium"
+      },
+      {
+        "date": "2026-08-08T12:00Z",
+        "timeValid": true,
+        "opponent": "AC Milan",
+        "home": true,
+        "score": 3,
+        "oppScore": 0,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": true,
+        "oppWinner": false,
+        "league": "Club Friendly",
+        "venue": "Gelora Bung Karno Stadium"
+      },
+      {
+        "date": "2026-08-05T11:30Z",
+        "timeValid": true,
+        "opponent": "Juventus",
+        "home": true,
+        "score": 0,
+        "oppScore": 1,
+        "completed": true,
+        "status": "STATUS_FULL_TIME",
+        "winner": false,
+        "oppWinner": true,
+        "league": "Club Friendly",
+        "venue": "Kai Tak Sports Park"
+      }
+    ],
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "fixtures": {
+    "data": [
+      {
+        "date": "2026-12-30T20:15Z",
+        "timeValid": true,
+        "opponent": "Ipswich Town",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Portman Road"
+      },
+      {
+        "date": "2027-01-03T14:00Z",
+        "timeValid": true,
+        "opponent": "Newcastle United",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-01-06T19:30Z",
+        "timeValid": true,
+        "opponent": "Crystal Palace",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Selhurst Park"
+      },
+      {
+        "date": "2027-01-10T16:30Z",
+        "timeValid": true,
+        "opponent": "Manchester United",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English FA Cup",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-01-16T15:00Z",
+        "timeValid": true,
+        "opponent": "Sunderland",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-01-25T20:00Z",
+        "timeValid": true,
+        "opponent": "Leeds United",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Elland Road"
+      },
+      {
+        "date": "2027-01-30T17:30Z",
+        "timeValid": true,
+        "opponent": "Nottingham Forest",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-02-06T17:30Z",
+        "timeValid": true,
+        "opponent": "Manchester United",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Old Trafford"
+      },
+      {
+        "date": "2027-02-10T19:30Z",
+        "timeValid": true,
+        "opponent": "Newcastle United",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "St. James' Park"
+      },
+      {
+        "date": "2027-02-20T15:00Z",
+        "timeValid": true,
+        "opponent": "Ipswich Town",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-02-28T14:00Z",
+        "timeValid": true,
+        "opponent": "Aston Villa",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Villa Park"
+      },
+      {
+        "date": "2027-03-03T20:00Z",
+        "timeValid": true,
+        "opponent": "Coventry City",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-03-13T15:00Z",
+        "timeValid": true,
+        "opponent": "Arsenal",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-03-20T15:00Z",
+        "timeValid": true,
+        "opponent": "Hull City",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "The MKM Stadium"
+      },
+      {
+        "date": "2027-04-10T14:00Z",
+        "timeValid": true,
+        "opponent": "Fulham",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-04-17T14:00Z",
+        "timeValid": true,
+        "opponent": "Brighton & Hove Albion",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "American Express Stadium"
+      },
+      {
+        "date": "2027-04-24T14:00Z",
+        "timeValid": true,
+        "opponent": "Manchester City",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-05-01T14:00Z",
+        "timeValid": true,
+        "opponent": "Liverpool",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Anfield"
+      },
+      {
+        "date": "2027-05-08T14:00Z",
+        "timeValid": true,
+        "opponent": "Tottenham Hotspur",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Tottenham Hotspur Stadium"
+      },
+      {
+        "date": "2027-05-15T14:00Z",
+        "timeValid": true,
+        "opponent": "Everton",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      },
+      {
+        "date": "2027-05-23T14:00Z",
+        "timeValid": true,
+        "opponent": "AFC Bournemouth",
+        "home": false,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Vitality Stadium"
+      },
+      {
+        "date": "2027-05-30T15:00Z",
+        "timeValid": true,
+        "opponent": "Brentford",
+        "home": true,
+        "score": null,
+        "oppScore": null,
+        "completed": false,
+        "status": "STATUS_SCHEDULED",
+        "winner": false,
+        "oppWinner": false,
+        "league": "English Premier League",
+        "venue": "Stamford Bridge"
+      }
+    ],
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "leaders": {
+    "data": {
+      "goals": {
+        "id": "284960",
+        "value": 8.0
+      },
+      "assists": {
+        "id": "256115",
+        "value": 5.0
+      }
+    },
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "roster": {
+    "data": {
+      "158626": "Emiliano Martínez",
+      "286774": "Gaga Slonina",
+      "300049": "Teddy Sharman-Lowe",
+      "332343": "Mike Penders",
+      "189007": "Reece James",
+      "265918": "Maxence Lacroix",
+      "270190": "Wesley Fofana",
+      "296410": "Levi Colwill",
+      "300331": "Pep Chavarría",
+      "308947": "Malo Gusto",
+      "353951": "Jorrel Hato",
+      "362486": "Marco Palestra",
+      "363218": "Aaron Anselmino",
+      "368317": "Josh Acheampong",
+      "408508": "Olutayo Subuloye",
+      "127262": "Jordan Henderson",
+      "265653": "Morgan Rogers",
+      "289877": "Moisés Caicedo",
+      "296395": "Cole Palmer",
+      "308217": "Romeo Lavia",
+      "320760": "Valentín Barco",
+      "376274": "Geovany Quenda",
+      "399562": "Mahdi Nicoll-Jazuli",
+      "399564": "Reggie Watson",
+      "115271": "Danny Welbeck",
+      "256115": "Pedro Neto",
+      "284960": "João Pedro",
+      "304871": "Emmanuel Emegha",
+      "339879": "Jamie Gittens",
+      "376481": "Estêvão"
+    },
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "chelsea": {
+    "data": [
+      {
+        "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
+        "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
+        "published": "2026-12-29T13:53:48Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Xabi Alonso: João Pedro is one of the best strikers in the world",
+        "url": "https://www.espn.com/soccer/story/_/id/50899426/chelsea-joao-pedro-xabi-alonso-premier-league",
+        "published": "2026-12-28T10:58:20Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' after boos at Coventry",
+        "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
+        "published": "2026-12-27T22:25:32Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Chelsea's João Pedro nets sublime hat trick on return to sink Coventry",
+        "url": "",
+        "published": "2026-12-27T23:04:54Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Coventry City 1-3 Chelsea: João Pedro hat trick seals 3-1 Blues win - as it happened",
+        "url": "https://www.espn.com/soccer/story/_/id/50890419/coventry-city-chelsea-live-premier-league-updates",
+        "published": "2026-12-27T16:10:00Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
+        "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
+        "published": "2026-12-26T22:58:22Z",
+        "source": "ESPN"
+      }
+    ],
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "world": {
+    "data": [
+      {
+        "title": "US strike on Havana in maps and images",
+        "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T13:34:52+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T01:41:10+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T00:02:30+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "One dead and five injured after California Sikh temple shooting",
+        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T14:27:41+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+        "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T11:19:52+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+        "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T13:52:30+00:00",
+        "source": "BBC News"
+      }
+    ],
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "us": {
+    "data": [
+      {
+        "title": "Watch: People elated and dancing in Miami's Little Havana",
+        "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T08:06:39+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T15:03:20+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T01:41:10+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "One dead and five injured after California Sikh temple shooting",
+        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T14:27:41+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "How Canada is turning its cultural hits into a soft power play",
+        "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T00:08:40+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-28T08:29:23+00:00",
+        "source": "BBC News"
+      }
+    ],
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "technology": {
+    "data": [
+      {
+        "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T01:44:59+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-28T03:37:58+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Indian courts have more than 50 million pending cases - can AI help?",
+        "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-28T00:20:31+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "German voice actors who fear being dubbed out of existence by AI",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-26T00:15:05+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-25T14:01:20+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T16:40:54+00:00",
+        "source": "BBC News"
+      }
+    ],
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "business": {
+    "data": [
+      {
+        "title": "Discount retailer Poundstretcher on brink of administration",
+        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T16:18:28+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-28T09:25:52+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-28T08:29:23+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-28T03:37:58+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+        "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-27T19:16:26+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Boxing Day sales footfall down 11% year on year",
+        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-26T18:08:04+00:00",
+        "source": "BBC News"
+      }
+    ],
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "football": {
+    "data": [
+      {
+        "title": "Man United's January transfers: What do they need, and which players will leave?",
+        "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
+        "published": "2026-12-29T08:40:28-05:00",
+        "source": "ESPN"
+      },
+      {
+        "title": "Which summer free agents should top clubs look to sign in January?",
+        "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window",
+        "published": "2026-12-29T08:40:28-05:00",
+        "source": "ESPN"
+      },
+      {
+        "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump",
+        "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
+        "published": "2026-12-29T09:17:49-05:00",
+        "source": "ESPN"
+      },
+      {
+        "title": "Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
+        "url": "https://www.espn.com/soccer/story/_/id/50901975/cristiano-ronaldo-1000-goals-bigger-ballon-dor-champions-league",
+        "published": "2026-12-29T09:17:50-05:00",
+        "source": "ESPN"
+      },
+      {
+        "title": "Mexico striker Quiñones' wife Ana Gabriela Esparza Flores dies, tributes pour in",
+        "url": "https://www.espn.com/soccer/story/_/id/50908397/julian-quinones-wife-ana-gabriela",
+        "published": "2026-12-29T09:17:50-05:00",
+        "source": "ESPN"
+      },
+      {
+        "title": "Mbappé reveals Ronaldo's words of wisdom on life at Real Madrid",
+        "url": "https://www.espn.com/soccer/story/_/id/50907808/kylian-mbappe-cristiano-ronaldo-advice",
+        "published": "2026-12-29T09:17:50-05:00",
+        "source": "ESPN"
+      }
+    ],
+    "fetched": "2026-12-29T16:39:59.817380+00:00"
+  }
+}
