@@ -10,6 +10,7 @@ on:
       - '.github/workflows/update-feed.yml'
       - 'scripts/update.js'
       - 'scripts/render-widget.js'
+      - 'scripts/render-dashboards.py'
 
 env:
   TEAM_ID: "133610"
@@ -34,11 +35,19 @@ jobs:
         run: node scripts/update.js
       - name: Render Chelsea widget
         run: node scripts/render-widget.js
+      - name: Render independent match centre and news pages
+        continue-on-error: true
+        run: python3 scripts/render-dashboards.py
+      - name: Assemble independent pages without replacing original widget
+        run: |
+          mkdir -p widget-site/match-centre widget-site/news
+          cp dashboard-pages/match-centre/index.html widget-site/match-centre/index.html
+          cp dashboard-pages/news/index.html widget-site/news/index.html
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add chelsea.json state.json
+          git add chelsea.json state.json dashboard-cache.json dashboard-pages
           git diff --cached --quiet || git commit -m "Update feed $(TZ=America/Indiana/Indianapolis date '+%F %H:%M')"
           git push
       - name: Upload widget for GitHub Pages
