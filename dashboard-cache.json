@@ -13,26 +13,26 @@
         "losses": 1
       },
       {
+        "id": "331",
+        "team": "Brighton & Hove Albion",
+        "rank": 2,
+        "points": 34,
+        "gamesPlayed": 18,
+        "pointDifferential": 25,
+        "wins": 10,
+        "ties": 4,
+        "losses": 4
+      },
+      {
         "id": "382",
         "team": "Manchester City",
-        "rank": 2,
+        "rank": 3,
         "points": 34,
         "gamesPlayed": 17,
         "pointDifferential": 12,
         "wins": 10,
         "ties": 4,
         "losses": 3
-      },
-      {
-        "id": "331",
-        "team": "Brighton & Hove Albion",
-        "rank": 3,
-        "points": 33,
-        "gamesPlayed": 17,
-        "pointDifferential": 25,
-        "wins": 10,
-        "ties": 3,
-        "losses": 4
       },
       {
         "id": "364",
@@ -115,11 +115,11 @@
         "id": "367",
         "team": "Tottenham Hotspur",
         "rank": 11,
-        "points": 23,
-        "gamesPlayed": 17,
+        "points": 24,
+        "gamesPlayed": 18,
         "pointDifferential": 1,
         "wins": 6,
-        "ties": 5,
+        "ties": 6,
         "losses": 6
       },
       {
@@ -222,7 +222,7 @@
         "losses": 10
       }
     ],
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "results": {
     "data": [
@@ -563,7 +563,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "roster": {
     "data": {
@@ -924,7 +924,7 @@
       "339879": "Jamie Gittens",
       "376481": "Estêvão"
     },
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "chelsea": {
     "data": [
@@ -965,7 +965,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "world": {
     "data": [
@@ -1006,7 +1006,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "us": {
     "data": [
@@ -1047,7 +1047,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "technology": {
     "data": [
@@ -1088,7 +1088,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "business": {
     "data": [
@@ -1129,7 +1129,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:12:08.281714+00:00"
+    "fetched": "2026-12-29T21:23:26.896118+00:00"
   },
   "football": {
     "data": [
@@ -1171,5 +1171,35 @@
       }
     ],
     "fetched": "2026-12-29T16:39:59.817380+00:00"
+  },
+  "_news_rotation": {
+    "world": [
+      "us defends attack on cuba after fierce criticism from china and russia at emergency un meeting",
+      "us strike on havana in maps and images"
+    ],
+    "us": [
+      "'stop being a bully': americans protest overnight against cuba strikes",
+      "three dead after storms in us northeast as west coast braces for more severe weather"
+    ],
+    "chelsea": [
+      "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
+      "xabi alonso: joão pedro is one of the best strikers in the world"
+    ],
+    "football": [
+      "man united's january transfers: what do they need, and which players will leave?",
+      "which summer free agents should top clubs look to sign in january?"
+    ],
+    "technology": [
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "singapore becomes first country to charge megaspeed in nvidia chip scandal",
+      "indian courts have more than 50 million pending cases - can ai help?",
+      "german voice actors who fear being dubbed out of existence by ai"
+    ],
+    "business": [
+      "discount retailer poundstretcher on brink of administration",
+      "'i'm not a size 10!' - your rights to return christmas presents",
+      "trump says he will not sign bill that puts tight limits on ai chip exports",
+      "singapore becomes first country to charge megaspeed in nvidia chip scandal"
+    ]
   }
 }
