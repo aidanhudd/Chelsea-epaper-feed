@@ -36,7 +36,7 @@ SOURCES = {
     "football": "https://www.espn.com/espn/rss/soccer/news",
 }
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument("--news-only", action="store_true", help="Refresh headlines without changing the match centre")
+parser.add_argument("--news-only", action="store_true", help="Refresh headlines without rebuilding match statistics")
 NEWS_ONLY = parser.parse_args().news_only
 NEWS_SOURCES = ("chelsea", "world", "us", "technology", "business", "football")
 
@@ -184,6 +184,49 @@ def page(title,css,body):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{h(title)}</title><style>
 *{{box-sizing:border-box}}html,body{{margin:0;background:white;color:#000}}body{{font-family:Arial,Helvetica,sans-serif}}main{{width:800px;height:480px;padding:13px 16px;overflow:hidden}}a{{color:inherit;text-decoration:none}}.small{{font-size:13px}}.muted{{font-weight:400}}.ellipsis{{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}{css}
 </style></head><body><main>{body}</main></body></html>"""
+# Match-centre headlines rotate independently of the Daily Brief.
+MATCH_NEWS_PATTERN=re.compile(r'<div class="newsbar"><b>[^<]*</b><span>[^<]*</span></div>')
+def match_news():
+    items={}
+    for item in data("chelsea",[])[:6]:
+        ident=clean(item.get("title")).casefold()
+        if ident and ident not in items: items[ident]=item
+    history=cache.get("_match_news_rotation")
+    if not isinstance(history,list):
+        # Seed the rotation from the previously published headline, when possible.
+        history=[]
+        try:
+            old=(OUT/"match-centre"/"index.html").read_text(encoding="utf-8")
+            bar=MATCH_NEWS_PATTERN.search(old)
+            if bar:
+                old_title=re.search(r"<span>(.*?)</span>",bar.group(0)).group(1)
+                history=[ident for ident,item in items.items() if h(trunc(item["title"],110))==old_title]
+        except OSError: pass
+    history=[ident for ident in history if ident in items]
+    rank={ident:i for i,ident in enumerate(history)}
+    transfer=lambda item: bool(re.search(r"transfer|signing|loan|deal|bid|linked",item["title"],re.I))
+    # Prefer new or least recently displayed articles; prioritize transfers on ties.
+    selected=min(items,key=lambda ident:(rank.get(ident,-1),not transfer(items[ident]))) if items else None
+    headline=items.get(selected)
+    if selected:
+        if selected in history: history.remove(selected)
+        history.append(selected)
+    label="TRANSFER WATCH" if headline and transfer(headline) else "CLUB NEWS"
+    title=h(trunc(headline["title"],110) if headline else "No club headline available")
+    return f'<div class="newsbar"><b>{label}</b><span>{title}</span></div>',history
+def save_match_rotation(history):
+    cache["_match_news_rotation"]=history
+    CACHE.write_text(json.dumps(cache,ensure_ascii=False,indent=2)+"\n")
+def render_match_news():
+    # Replace only the existing news strip. Keep all sports data, countdown,
+    # styles and the last statistics-update timestamp exactly as published.
+    path=OUT/"match-centre"/"index.html"
+    old=path.read_text(encoding="utf-8")
+    bar,history=match_news()
+    updated,count=MATCH_NEWS_PATTERN.subn(lambda _:bar,old)
+    if count!=1: raise ValueError("Expected exactly one match centre news strip")
+    save("match-centre",updated)
+    save_match_rotation(history)
 def render_match():
     rows=data("standings",[]); che=next((x for x in rows if x.get("id")==TEAM),None)
     pos=che.get("rank") if che else None
@@ -231,9 +274,7 @@ def render_match():
         name=roster.get(p.get("id"))
         return (h(trunc(name,22)),h(int(value)) if isinstance(value,(int,float)) else "—") if name else ("Unavailable","—")
     g,gv=player("goals");a,av=player("assists")
-    news=data("chelsea",[])
-    headline=next((n for n in news if re.search(r"transfer|signing|loan|deal|bid|linked",n["title"],re.I)),news[0] if news else None)
-    news_label="TRANSFER WATCH" if headline and re.search(r"transfer|signing|loan|deal|bid|linked",headline["title"],re.I) else "CLUB NEWS"
+    newsbar,match_history=match_news()
     delta=(date(fixtures[0]["date"])-NOW) if fixtures and fixtures[0]["timeValid"] else None
     countdown=(f"{delta.days}d {delta.seconds//3600}h TO KICKOFF" if delta and delta.days>=1 else f"{int(delta.total_seconds()//3600)}h {(delta.seconds%3600)//60}m TO KICKOFF" if delta and delta.total_seconds()>=0 else "KICKOFF TBD")
     css="""
@@ -245,8 +286,9 @@ header{height:55px;display:flex;align-items:center;justify-content:space-between
 <section class="matches"><div><h2>LAST MATCH · FT</h2><div class="scoreline"><div class="club">{h(home)}</div><div class="score">{h(score)}</div><div class="club">{h(away)}</div></div><div class="matchmeta">{h(match_meta)}</div></div>
 <div class="form"><span class="formlabel">LAST 5</span>{form}</div><div class="fixtures"><h2>UPCOMING FIXTURES</h2>{fixtures_html}</div>
 <div class="leaders"><div class="leader"><div><small>PL TOP SCORER</small><strong>{g}</strong></div><em>{gv}</em></div><div class="leader"><div><small>PL TOP ASSISTS</small><strong>{a}</strong></div><em>{av}</em></div></div></section></div>
-<div class="newsbar"><b>{news_label}</b><span>{h(trunc(headline["title"],110) if headline else "No club headline available")}</span></div><div class="footer"><span>ESPN · TheSportsDB fallback · Indiana time</span><span>{h(source_state(["standings","results","fixtures","roster","leaders","chelsea"]))}</span></div>"""
+{newsbar}<div class="footer"><span>ESPN · TheSportsDB fallback · Indiana time</span><span>{h(source_state(["standings","results","fixtures","roster","leaders","chelsea"]))}</span></div>"""
     save("match-centre",page("Chelsea Match Centre",css,body))
+    save_match_rotation(match_history)
 def render_news():
     def article(item,tag):
         if not item: return '<div class="article"><div class="byline">SOURCE UNAVAILABLE</div><div class="headline">Check back after the next refresh.</div></div>'
@@ -306,7 +348,7 @@ main{padding:11px 16px}header{height:76px;border-top:3px solid black;border-bott
     save("news",page("The Daily Brief",css,body))
     cache["_news_rotation"]=rotation
     CACHE.write_text(json.dumps(cache,ensure_ascii=False,indent=2)+"\n")
-renderers = (("news",render_news),) if NEWS_ONLY else (("match-centre",render_match),("news",render_news))
+renderers = (("match-centre news",render_match_news),("news",render_news)) if NEWS_ONLY else (("match-centre",render_match),("news",render_news))
 for name,renderer in renderers:
     try: renderer();print(f"{name}: generated",flush=True)
     except Exception as exc: print(f"{name}: rendering failed; retaining previous page ({exc})",flush=True)
