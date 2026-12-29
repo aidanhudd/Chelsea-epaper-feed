@@ -222,7 +222,7 @@
         "losses": 10
       }
     ],
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "results": {
     "data": [
@@ -563,7 +563,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "roster": {
     "data": {
@@ -924,14 +924,14 @@
       "339879": "Jamie Gittens",
       "376481": "Estêvão"
     },
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "chelsea": {
     "data": [
       {
         "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
         "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
-        "published": "2026-12-29T13:53:48Z",
+        "published": "2026-12-29T20:45:07Z",
         "source": "ESPN"
       },
       {
@@ -965,10 +965,16 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "world": {
     "data": [
+      {
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T20:40:58+00:00",
+        "source": "BBC News"
+      },
       {
         "title": "US strike on Havana in maps and images",
         "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
@@ -998,15 +1004,9 @@
         "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-29T11:19:52+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T18:33:55+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "us": {
     "data": [
@@ -1047,7 +1047,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "technology": {
     "data": [
@@ -1088,7 +1088,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "business": {
     "data": [
@@ -1129,7 +1129,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T19:10:44.162950+00:00"
+    "fetched": "2026-12-29T21:12:08.281714+00:00"
   },
   "football": {
     "data": [
