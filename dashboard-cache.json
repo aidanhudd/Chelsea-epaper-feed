@@ -222,7 +222,7 @@
         "losses": 10
       }
     ],
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "results": {
     "data": [
@@ -563,7 +563,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "roster": {
     "data": {
@@ -924,7 +924,7 @@
       "339879": "Jamie Gittens",
       "376481": "Estêvão"
     },
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "chelsea": {
     "data": [
@@ -965,7 +965,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "world": {
     "data": [
@@ -982,15 +982,15 @@
         "source": "BBC News"
       },
       {
-        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-        "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T00:02:30+00:00",
-        "source": "BBC News"
-      },
-      {
         "title": "One dead and five injured after California Sikh temple shooting",
         "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-29T14:27:41+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T17:54:00+00:00",
         "source": "BBC News"
       },
       {
@@ -1000,20 +1000,38 @@
         "source": "BBC News"
       },
       {
-        "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-        "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T13:52:30+00:00",
+        "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T18:33:55+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "us": {
     "data": [
       {
-        "title": "Watch: People elated and dancing in Miami's Little Havana",
-        "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T08:06:39+00:00",
+        "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+        "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T19:03:56+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T18:33:55+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "How Canada is turning its cultural hits into a soft power play",
+        "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T00:08:40+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "One dead and five injured after California Sikh temple shooting",
+        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T14:27:41+00:00",
         "source": "BBC News"
       },
       {
@@ -1027,27 +1045,9 @@
         "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-29T01:41:10+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "One dead and five injured after California Sikh temple shooting",
-        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T14:27:41+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "How Canada is turning its cultural hits into a soft power play",
-        "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T00:08:40+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-28T08:29:23+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "technology": {
     "data": [
@@ -1088,7 +1088,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "business": {
     "data": [
@@ -1129,7 +1129,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T16:40:59.751044+00:00"
+    "fetched": "2026-12-29T19:10:44.162950+00:00"
   },
   "football": {
     "data": [
