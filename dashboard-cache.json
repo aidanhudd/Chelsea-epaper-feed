@@ -35,9 +35,20 @@
         "losses": 3
       },
       {
+        "id": "357",
+        "team": "Leeds United",
+        "rank": 4,
+        "points": 30,
+        "gamesPlayed": 18,
+        "pointDifferential": 13,
+        "wins": 8,
+        "ties": 6,
+        "losses": 4
+      },
+      {
         "id": "364",
         "team": "Liverpool",
-        "rank": 4,
+        "rank": 5,
         "points": 30,
         "gamesPlayed": 17,
         "pointDifferential": 7,
@@ -48,24 +59,13 @@
       {
         "id": "362",
         "team": "Aston Villa",
-        "rank": 5,
+        "rank": 6,
         "points": 28,
         "gamesPlayed": 17,
         "pointDifferential": 8,
         "wins": 7,
         "ties": 7,
         "losses": 3
-      },
-      {
-        "id": "357",
-        "team": "Leeds United",
-        "rank": 6,
-        "points": 27,
-        "gamesPlayed": 17,
-        "pointDifferential": 8,
-        "wins": 7,
-        "ties": 6,
-        "losses": 4
       },
       {
         "id": "337",
@@ -90,26 +90,26 @@
         "losses": 7
       },
       {
-        "id": "306",
-        "team": "Hull City",
-        "rank": 9,
-        "points": 25,
-        "gamesPlayed": 17,
-        "pointDifferential": 6,
-        "wins": 6,
-        "ties": 7,
-        "losses": 4
-      },
-      {
         "id": "361",
         "team": "Newcastle United",
-        "rank": 10,
+        "rank": 9,
         "points": 25,
         "gamesPlayed": 17,
         "pointDifferential": 3,
         "wins": 7,
         "ties": 4,
         "losses": 6
+      },
+      {
+        "id": "306",
+        "team": "Hull City",
+        "rank": 10,
+        "points": 25,
+        "gamesPlayed": 18,
+        "pointDifferential": 1,
+        "wins": 6,
+        "ties": 7,
+        "losses": 5
       },
       {
         "id": "367",
@@ -222,7 +222,7 @@
         "losses": 10
       }
     ],
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "results": {
     "data": [
@@ -563,7 +563,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "roster": {
     "data": {
@@ -924,7 +924,7 @@
       "339879": "Jamie Gittens",
       "376481": "Estêvão"
     },
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "chelsea": {
     "data": [
@@ -965,7 +965,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "world": {
     "data": [
@@ -1006,7 +1006,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "us": {
     "data": [
@@ -1047,7 +1047,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "technology": {
     "data": [
@@ -1088,7 +1088,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "business": {
     "data": [
@@ -1129,77 +1129,87 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:23:26.896118+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "football": {
     "data": [
       {
-        "title": "Man United's January transfers: What do they need, and which players will leave?",
-        "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
-        "published": "2026-12-29T08:40:28-05:00",
+        "title": "Follow live: Man City riding high in push to the top of Premier League table",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton",
+        "published": "2026-12-29T15:08:16-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Which summer free agents should top clubs look to sign in January?",
-        "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window",
-        "published": "2026-12-29T08:40:28-05:00",
+        "title": "Maresca drops Man City goalkeeper Donnarumma after series of errors",
+        "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+        "published": "2026-12-29T15:20:53-05:00",
         "source": "ESPN"
       },
       {
         "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump",
         "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
-        "published": "2026-12-29T09:17:49-05:00",
+        "published": "2026-12-29T15:20:53-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
-        "url": "https://www.espn.com/soccer/story/_/id/50901975/cristiano-ronaldo-1000-goals-bigger-ballon-dor-champions-league",
-        "published": "2026-12-29T09:17:50-05:00",
+        "title": "Seattle signs USWNT's Cooper in record transfer between NWSL clubs",
+        "url": "https://www.espn.com/soccer/story/_/id/50911258/seattle-reign-michelle-cooper-transfer-record-usa-kansas-city",
+        "published": "2026-12-29T15:20:53-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Mexico striker Quiñones' wife Ana Gabriela Esparza Flores dies, tributes pour in",
-        "url": "https://www.espn.com/soccer/story/_/id/50908397/julian-quinones-wife-ana-gabriela",
-        "published": "2026-12-29T09:17:50-05:00",
+        "title": "10-man Wrexham dealt blow to playoff hopes after loss to Blackburn",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401879666",
+        "published": "2026-12-29T15:20:53-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Mbappé reveals Ronaldo's words of wisdom on life at Real Madrid",
-        "url": "https://www.espn.com/soccer/story/_/id/50907808/kylian-mbappe-cristiano-ronaldo-advice",
-        "published": "2026-12-29T09:17:50-05:00",
+        "title": "Sporting KC appoints reigning Dutch coach of the year Schreuder",
+        "url": "https://www.espn.com/soccer/story/_/id/50910773/mls-sporting-kansas-city-coach-dick-schreuder-nec-nijmegen",
+        "published": "2026-12-29T15:20:53-05:00",
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-29T16:39:59.817380+00:00"
+    "fetched": "2026-12-29T21:28:10.316454+00:00"
   },
   "_news_rotation": {
     "world": [
       "us defends attack on cuba after fierce criticism from china and russia at emergency un meeting",
-      "us strike on havana in maps and images"
+      "us strike on havana in maps and images",
+      "democrats push war powers measure after trump's strikes on cuba"
     ],
     "us": [
       "'stop being a bully': americans protest overnight against cuba strikes",
-      "three dead after storms in us northeast as west coast braces for more severe weather"
+      "three dead after storms in us northeast as west coast braces for more severe weather",
+      "how canada is turning its cultural hits into a soft power play"
     ],
     "chelsea": [
       "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
-      "xabi alonso: joão pedro is one of the best strikers in the world"
+      "xabi alonso: joão pedro is one of the best strikers in the world",
+      "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry"
     ],
     "football": [
-      "man united's january transfers: what do they need, and which players will leave?",
-      "which summer free agents should top clubs look to sign in january?"
+      "follow live: man city riding high in push to the top of premier league table"
     ],
     "technology": [
       "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
-      "german voice actors who fear being dubbed out of existence by ai"
+      "german voice actors who fear being dubbed out of existence by ai",
+      "china warns of global economic chaos over us chip law",
+      "sale of meta smart glasses banned in netherlands"
     ],
     "business": [
       "discount retailer poundstretcher on brink of administration",
       "'i'm not a size 10!' - your rights to return christmas presents",
       "trump says he will not sign bill that puts tight limits on ai chip exports",
-      "singapore becomes first country to charge megaspeed in nvidia chip scandal"
+      "singapore becomes first country to charge megaspeed in nvidia chip scandal",
+      "rail passengers in parts of uk urged not to travel due to disruption and 'extremely busy' services",
+      "boxing day sales footfall down 11% year on year"
     ]
-  }
+  },
+  "_match_news_rotation": [
+    "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
+    "xabi alonso: joão pedro is one of the best strikers in the world"
+  ]
 }
