@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import escape, unescape
+import argparse
 import json
 from pathlib import Path
 import re
@@ -34,6 +35,11 @@ SOURCES = {
     "business": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "football": "https://www.espn.com/espn/rss/soccer/news",
 }
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--news-only", action="store_true", help="Refresh headlines without changing the match centre")
+NEWS_ONLY = parser.parse_args().news_only
+NEWS_SOURCES = ("chelsea", "world", "us", "technology", "business", "football")
+
 def clean(v):
     return re.sub(r"\s+", " ", unescape(str(v or ""))).strip()
 def h(v):
@@ -149,7 +155,7 @@ try:
 except (OSError,ValueError): cache={}
 failed_sources = set()
 with ThreadPoolExecutor(max_workers=8) as pool:
-    jobs={k:pool.submit(load,k) for k in SOURCES}
+    jobs={k:pool.submit(load,k) for k in (NEWS_SOURCES if NEWS_ONLY else SOURCES)}
     for k,job in jobs.items():
         try:
             cache[k]={"data":job.result(),"fetched":NOW.isoformat()}
@@ -258,6 +264,7 @@ main{padding:11px 16px}header{height:76px;border-top:3px solid black;border-bott
 """
     body=f'<header><h1>The Daily Brief</h1><div class="date">{h(LOCAL.strftime("%A, %B %-d, %Y"))} · INDIANA EDITION</div></header><div class="grid">{"".join(sections)}</div><footer><span>BBC NEWS · ESPN · Public headlines only</span><span>{h(source_state(["world","us","chelsea","football","technology","business"]))}</span></footer>'
     save("news",page("The Daily Brief",css,body))
-for name,renderer in (("match-centre",render_match),("news",render_news)):
+renderers = (("news",render_news),) if NEWS_ONLY else (("match-centre",render_match),("news",render_news))
+for name,renderer in renderers:
     try: renderer();print(f"{name}: generated",flush=True)
     except Exception as exc: print(f"{name}: rendering failed; retaining previous page ({exc})",flush=True)

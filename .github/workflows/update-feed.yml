@@ -2,7 +2,9 @@ name: Update Chelsea feed
 
 on:
   schedule:
-    - cron: "17 */2 * * *"   # every 2 hours
+    - cron: "17 */2 * * *"   # full Chelsea and news update every 2 hours
+    - cron: "17 1-23/2 * * *" # news only, on odd UTC hours
+    - cron: "47 * * * *"      # news only, half past each scheduled :17 update
   workflow_dispatch:          # run by hand from the Actions tab
   push:
     branches: [main]
@@ -15,6 +17,7 @@ on:
 env:
   TEAM_ID: "133610"
   FEED_TZ: "America/Indiana/Indianapolis"
+  NEWS_ONLY: ${{ github.event_name == 'schedule' && github.event.schedule != '17 */2 * * *' }}
 
 permissions:
   contents: write
@@ -28,16 +31,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 20
       - name: Build chelsea.json
+        if: env.NEWS_ONLY != 'true'
         run: node scripts/update.js
       - name: Render Chelsea widget
         run: node scripts/render-widget.js
       - name: Render independent match centre and news pages
         continue-on-error: true
-        run: python3 scripts/render-dashboards.py
+        run: |
+          if [ "$NEWS_ONLY" = "true" ]; then
+            python3 scripts/render-dashboards.py --news-only
+          else
+            python3 scripts/render-dashboards.py
+          fi
       - name: Assemble independent pages without replacing original widget
         run: |
           mkdir -p widget-site/match-centre widget-site/news
@@ -48,7 +59,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
           git add chelsea.json state.json dashboard-cache.json dashboard-pages
-          git diff --cached --quiet || git commit -m "Update feed $(TZ=America/Indiana/Indianapolis date '+%F %H:%M')"
+          if [ "$NEWS_ONLY" = "true" ]; then
+            label="Update Daily Brief"
+          else
+            label="Update feed"
+          fi
+          git diff --cached --quiet || git commit -m "$label $(TZ=America/Indiana/Indianapolis date '+%F %H:%M')"
           git push
       - name: Upload widget for GitHub Pages
         uses: actions/upload-pages-artifact@v4
