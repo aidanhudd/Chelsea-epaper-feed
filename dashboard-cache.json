@@ -222,7 +222,7 @@
         "losses": 10
       }
     ],
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "results": {
     "data": [
@@ -563,7 +563,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "roster": {
     "data": {
@@ -924,10 +924,16 @@
       "339879": "Jamie Gittens",
       "376481": "Estêvão"
     },
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "chelsea": {
     "data": [
+      {
+        "title": "January transfer window preview: What do Europe's big clubs need?",
+        "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+        "published": "2026-12-30T10:15:18Z",
+        "source": "ESPN"
+      },
       {
         "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
         "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
@@ -957,15 +963,9 @@
         "url": "",
         "published": "2026-12-27T23:04:54Z",
         "source": "ESPN"
-      },
-      {
-        "title": "Coventry City 1-3 Chelsea: João Pedro hat trick seals 3-1 Blues win - as it happened",
-        "url": "https://www.espn.com/soccer/story/_/id/50890419/coventry-city-chelsea-live-premier-league-updates",
-        "published": "2026-12-27T16:10:00Z",
-        "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T08:42:26.341178+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "world": {
     "data": [
@@ -976,27 +976,27 @@
         "source": "BBC News"
       },
       {
-        "title": "Cuba backlash puts distance between US and European allies",
-        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T01:33:11+00:00",
-        "source": "BBC News"
-      },
-      {
         "title": "Cubans tell of anxiety and fears over what could follow US strikes",
         "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-29T21:34:32+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T03:43:45+00:00",
+        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T11:29:11+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Adoption rights campaigner Philomena Lee dies",
-        "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T05:07:00+00:00",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T10:47:35+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+        "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T08:25:19+00:00",
         "source": "BBC News"
       },
       {
@@ -1006,32 +1006,26 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T08:42:26.341178+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "us": {
     "data": [
       {
-        "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
-        "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T19:03:56+00:00",
+        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T07:34:28+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T02:28:36+00:00",
+        "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+        "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T06:10:02+00:00",
         "source": "BBC News"
       },
       {
-        "title": "How Canada is turning its cultural hits into a soft power play",
-        "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T00:08:40+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "One dead and five injured after California Sikh temple shooting",
-        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T14:27:41+00:00",
+        "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T01:33:11+00:00",
         "source": "BBC News"
       },
       {
@@ -1041,20 +1035,26 @@
         "source": "BBC News"
       },
       {
-        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T01:41:10+00:00",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T10:47:35+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T02:28:36+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T08:42:26.341178+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "technology": {
     "data": [
       {
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
         "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T03:43:45+00:00",
+        "published": "2026-12-30T10:47:35+00:00",
         "source": "BBC News"
       },
       {
@@ -1088,14 +1088,14 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T08:42:26.341178+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "business": {
     "data": [
       {
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
         "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T03:43:45+00:00",
+        "published": "2026-12-30T10:47:35+00:00",
         "source": "BBC News"
       },
       {
@@ -1129,7 +1129,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T08:42:26.341178+00:00"
+    "fetched": "2026-12-30T11:52:50.997957+00:00"
   },
   "football": {
     "data": [
@@ -1175,47 +1175,45 @@
   "_news_rotation": {
     "world": [
       "cubans tell of anxiety and fears over what could follow us strikes",
-      "cuba backlash puts distance between us and european allies",
       "trump says us talking to cuba 'on daily basis' after strikes",
-      "google says cutting-edge ai code stolen in christmas hack"
+      "google says cutting-edge ai code stolen in christmas hack",
+      "russia and ukraine carry out deadly strikes ahead of new year ceasefire"
     ],
     "us": [
-      "'stop being a bully': americans protest overnight against cuba strikes",
-      "how canada is turning its cultural hits into a soft power play",
       "'huge disappointment' or 'very hopeful': how americans feel about cuba strikes",
       "four dead after storms in us northeast as west coast braces for severe weather",
-      "one dead and five injured after california sikh temple shooting",
-      "democrats push war powers measure after trump's strikes on cuba"
+      "trump says us talking to cuba 'on daily basis' after strikes"
     ],
     "chelsea": [
       "xabi alonso: joão pedro is one of the best strikers in the world",
       "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
       "chelsea's joão pedro nets sublime hat trick on return to sink coventry",
-      "coventry city 1-3 chelsea: joão pedro hat trick seals 3-1 blues win - as it happened",
       "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
-      "espn scoutcenter: chelsea midfield targets for january transfer window"
+      "espn scoutcenter: chelsea midfield targets for january transfer window",
+      "january transfer window preview: what do europe's big clubs need?"
     ],
     "football": [
       "pochettino hints balogun ban u-turn wasn't due to trump",
       "seattle signs uswnt's cooper in record transfer between nwsl clubs",
       "manchester city need a january fix, but who would join them now?",
-      "donnarumma benched, replacement rulli shines in man city draw at everton"
+      "donnarumma benched, replacement rulli shines in man city draw at everton",
+      "santos goalkeeper diógenes missing after boat accident near rio de janeiro"
     ],
     "technology": [
-      "google says cutting-edge ai code stolen in christmas hack",
-      "china warns of global economic chaos over us chip law",
       "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
-      "german voice actors who fear being dubbed out of existence by ai"
+      "german voice actors who fear being dubbed out of existence by ai",
+      "google says cutting-edge ai code stolen in christmas hack",
+      "china warns of global economic chaos over us chip law"
     ],
     "business": [
-      "india's biggest corporate feuds that went public in 2026",
-      "discount retailer poundstretcher on brink of administration",
       "google says cutting-edge ai code stolen in christmas hack",
       "the end of the world? why some experts are worried - and others aren't",
       "'i'm not a size 10!' - your rights to return christmas presents",
-      "trump says he will not sign bill that puts tight limits on ai chip exports"
+      "trump says he will not sign bill that puts tight limits on ai chip exports",
+      "india's biggest corporate feuds that went public in 2026",
+      "discount retailer poundstretcher on brink of administration"
     ]
   },
   "_match_news_rotation": [
@@ -1223,7 +1221,7 @@
     "xabi alonso: joão pedro is one of the best strikers in the world",
     "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
     "chelsea's joão pedro nets sublime hat trick on return to sink coventry",
-    "coventry city 1-3 chelsea: joão pedro hat trick seals 3-1 blues win - as it happened",
-    "espn scoutcenter: chelsea midfield targets for january transfer window"
+    "espn scoutcenter: chelsea midfield targets for january transfer window",
+    "january transfer window preview: what do europe's big clubs need?"
   ]
 }
