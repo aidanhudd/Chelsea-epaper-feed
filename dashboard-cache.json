@@ -13,26 +13,26 @@
         "losses": 1
       },
       {
+        "id": "382",
+        "team": "Manchester City",
+        "rank": 2,
+        "points": 35,
+        "gamesPlayed": 18,
+        "pointDifferential": 12,
+        "wins": 10,
+        "ties": 5,
+        "losses": 3
+      },
+      {
         "id": "331",
         "team": "Brighton & Hove Albion",
-        "rank": 2,
+        "rank": 3,
         "points": 34,
         "gamesPlayed": 18,
         "pointDifferential": 25,
         "wins": 10,
         "ties": 4,
         "losses": 4
-      },
-      {
-        "id": "382",
-        "team": "Manchester City",
-        "rank": 3,
-        "points": 34,
-        "gamesPlayed": 17,
-        "pointDifferential": 12,
-        "wins": 10,
-        "ties": 4,
-        "losses": 3
       },
       {
         "id": "357",
@@ -134,23 +134,23 @@
         "losses": 6
       },
       {
-        "id": "393",
-        "team": "Nottingham Forest",
+        "id": "368",
+        "team": "Everton",
         "rank": 13,
-        "points": 18,
-        "gamesPlayed": 17,
-        "pointDifferential": -6,
+        "points": 19,
+        "gamesPlayed": 18,
+        "pointDifferential": -7,
         "wins": 4,
-        "ties": 6,
+        "ties": 7,
         "losses": 7
       },
       {
-        "id": "368",
-        "team": "Everton",
+        "id": "393",
+        "team": "Nottingham Forest",
         "rank": 14,
         "points": 18,
         "gamesPlayed": 17,
-        "pointDifferential": -7,
+        "pointDifferential": -6,
         "wins": 4,
         "ties": 6,
         "losses": 7
@@ -222,7 +222,7 @@
         "losses": 10
       }
     ],
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "results": {
     "data": [
@@ -563,7 +563,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "roster": {
     "data": {
@@ -924,7 +924,7 @@
       "339879": "Jamie Gittens",
       "376481": "Estêvão"
     },
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "chelsea": {
     "data": [
@@ -965,14 +965,20 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T00:58:15.674759+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "world": {
     "data": [
       {
         "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T20:40:58+00:00",
+        "published": "2026-12-30T01:21:28+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Cuba backlash puts distance between US and European allies",
+        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T01:33:11+00:00",
         "source": "BBC News"
       },
       {
@@ -982,31 +988,25 @@
         "source": "BBC News"
       },
       {
-        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T01:41:10+00:00",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T02:07:18+00:00",
         "source": "BBC News"
       },
       {
-        "title": "One dead and five injured after California Sikh temple shooting",
-        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T14:27:41+00:00",
+        "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+        "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T00:47:02+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-        "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T17:54:00+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-        "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T11:19:52+00:00",
+        "title": "The end of the world? Why some experts are worried - and others aren't",
+        "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T01:03:49+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T00:58:15.674759+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "us": {
     "data": [
@@ -1017,9 +1017,9 @@
         "source": "BBC News"
       },
       {
-        "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+        "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
         "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T23:46:29+00:00",
+        "published": "2026-12-30T02:28:36+00:00",
         "source": "BBC News"
       },
       {
@@ -1047,10 +1047,16 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T00:58:15.674759+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "technology": {
     "data": [
+      {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T02:07:18+00:00",
+        "source": "BBC News"
+      },
       {
         "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
         "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
@@ -1080,15 +1086,9 @@
         "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-25T14:01:20+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "Sale of Meta smart glasses banned in Netherlands",
-        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-24T16:40:54+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T00:58:15.674759+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "business": {
     "data": [
@@ -1096,6 +1096,18 @@
         "title": "Discount retailer Poundstretcher on brink of administration",
         "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-29T16:18:28+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T02:07:18+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "India's biggest corporate feuds that went public in 2026",
+        "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T01:40:10+00:00",
         "source": "BBC News"
       },
       {
@@ -1115,21 +1127,9 @@
         "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-28T03:37:58+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-        "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-27T19:16:26+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "Boxing Day sales footfall down 11% year on year",
-        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-26T18:08:04+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T00:58:15.674759+00:00"
+    "fetched": "2026-12-30T02:41:23.611799+00:00"
   },
   "football": {
     "data": [
@@ -1175,49 +1175,50 @@
   "_news_rotation": {
     "world": [
       "us defends attack on cuba after fierce criticism from china and russia at emergency un meeting",
-      "democrats push war powers measure after trump's strikes on cuba",
       "cubans tell of anxiety and fears over what could follow us strikes",
-      "one dead and five injured after california sikh temple shooting"
+      "cuba backlash puts distance between us and european allies"
     ],
     "us": [
       "'stop being a bully': americans protest overnight against cuba strikes",
       "how canada is turning its cultural hits into a soft power play",
-      "four dead after storms in us northeast as west coast braces for more severe weather",
-      "'huge disappointment' or 'very hopeful': how americans feel about cuba strikes"
+      "'huge disappointment' or 'very hopeful': how americans feel about cuba strikes",
+      "four dead after storms in us northeast as west coast braces for severe weather"
     ],
     "chelsea": [
       "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
       "xabi alonso: joão pedro is one of the best strikers in the world",
       "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
       "chelsea's joão pedro nets sublime hat trick on return to sink coventry",
-      "coventry city 1-3 chelsea: joão pedro hat trick seals 3-1 blues win - as it happened"
+      "coventry city 1-3 chelsea: joão pedro hat trick seals 3-1 blues win - as it happened",
+      "no beef with frank lampard over '05 ankle break in chelsea - liverpool clash - xabi alonso"
     ],
     "football": [
       "follow live: man city riding high in push to the top of premier league table",
       "maresca drops man city goalkeeper donnarumma after series of errors",
-      "pochettino hints balogun ban u-turn wasn't due to trump"
+      "pochettino hints balogun ban u-turn wasn't due to trump",
+      "seattle signs uswnt's cooper in record transfer between nwsl clubs"
     ],
     "technology": [
-      "china warns of global economic chaos over us chip law",
-      "sale of meta smart glasses banned in netherlands",
       "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
-      "german voice actors who fear being dubbed out of existence by ai"
+      "german voice actors who fear being dubbed out of existence by ai",
+      "google says cutting-edge ai code stolen in christmas hack",
+      "china warns of global economic chaos over us chip law"
     ],
     "business": [
-      "rail passengers in parts of uk urged not to travel due to disruption and 'extremely busy' services",
-      "boxing day sales footfall down 11% year on year",
-      "discount retailer poundstretcher on brink of administration",
       "'i'm not a size 10!' - your rights to return christmas presents",
       "trump says he will not sign bill that puts tight limits on ai chip exports",
-      "singapore becomes first country to charge megaspeed in nvidia chip scandal"
+      "singapore becomes first country to charge megaspeed in nvidia chip scandal",
+      "india's biggest corporate feuds that went public in 2026",
+      "discount retailer poundstretcher on brink of administration"
     ]
   },
   "_match_news_rotation": [
     "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
     "xabi alonso: joão pedro is one of the best strikers in the world",
     "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
-    "chelsea's joão pedro nets sublime hat trick on return to sink coventry"
+    "chelsea's joão pedro nets sublime hat trick on return to sink coventry",
+    "coventry city 1-3 chelsea: joão pedro hat trick seals 3-1 blues win - as it happened"
   ]
 }
