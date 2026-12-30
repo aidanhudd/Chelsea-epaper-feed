@@ -965,7 +965,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T00:33:54.386679+00:00"
   },
   "world": {
     "data": [
@@ -976,9 +976,9 @@
         "source": "BBC News"
       },
       {
-        "title": "US strike on Havana in maps and images",
-        "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T13:34:52+00:00",
+        "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+        "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T21:34:32+00:00",
         "source": "BBC News"
       },
       {
@@ -1006,7 +1006,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T00:33:54.386679+00:00"
   },
   "us": {
     "data": [
@@ -1017,9 +1017,9 @@
         "source": "BBC News"
       },
       {
-        "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+        "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
         "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T18:33:55+00:00",
+        "published": "2026-12-29T23:46:29+00:00",
         "source": "BBC News"
       },
       {
@@ -1047,7 +1047,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T00:33:54.386679+00:00"
   },
   "technology": {
     "data": [
@@ -1088,7 +1088,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T00:33:54.386679+00:00"
   },
   "business": {
     "data": [
@@ -1129,7 +1129,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T00:33:54.386679+00:00"
   },
   "football": {
     "data": [
@@ -1175,41 +1175,44 @@
   "_news_rotation": {
     "world": [
       "us defends attack on cuba after fierce criticism from china and russia at emergency un meeting",
-      "us strike on havana in maps and images",
-      "democrats push war powers measure after trump's strikes on cuba"
+      "democrats push war powers measure after trump's strikes on cuba",
+      "cubans tell of anxiety and fears over what could follow us strikes"
     ],
     "us": [
       "'stop being a bully': americans protest overnight against cuba strikes",
-      "three dead after storms in us northeast as west coast braces for more severe weather",
-      "how canada is turning its cultural hits into a soft power play"
+      "how canada is turning its cultural hits into a soft power play",
+      "four dead after storms in us northeast as west coast braces for more severe weather"
     ],
     "chelsea": [
       "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
       "xabi alonso: joão pedro is one of the best strikers in the world",
-      "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry"
+      "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
+      "chelsea's joão pedro nets sublime hat trick on return to sink coventry"
     ],
     "football": [
-      "follow live: man city riding high in push to the top of premier league table"
+      "follow live: man city riding high in push to the top of premier league table",
+      "maresca drops man city goalkeeper donnarumma after series of errors"
     ],
     "technology": [
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
-      "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
       "german voice actors who fear being dubbed out of existence by ai",
       "china warns of global economic chaos over us chip law",
-      "sale of meta smart glasses banned in netherlands"
+      "sale of meta smart glasses banned in netherlands",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "singapore becomes first country to charge megaspeed in nvidia chip scandal"
     ],
     "business": [
-      "discount retailer poundstretcher on brink of administration",
-      "'i'm not a size 10!' - your rights to return christmas presents",
       "trump says he will not sign bill that puts tight limits on ai chip exports",
       "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "rail passengers in parts of uk urged not to travel due to disruption and 'extremely busy' services",
-      "boxing day sales footfall down 11% year on year"
+      "boxing day sales footfall down 11% year on year",
+      "discount retailer poundstretcher on brink of administration",
+      "'i'm not a size 10!' - your rights to return christmas presents"
     ]
   },
   "_match_news_rotation": [
     "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
-    "xabi alonso: joão pedro is one of the best strikers in the world"
+    "xabi alonso: joão pedro is one of the best strikers in the world",
+    "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry"
   ]
 }
