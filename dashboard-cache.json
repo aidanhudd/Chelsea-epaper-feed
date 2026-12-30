@@ -965,7 +965,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T16:36:31.412835+00:00"
+    "fetched": "2026-12-30T16:58:09.442253+00:00"
   },
   "world": {
     "data": [
@@ -994,9 +994,9 @@
         "source": "BBC News"
       },
       {
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T10:47:35+00:00",
+        "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T15:35:16+00:00",
         "source": "BBC News"
       },
       {
@@ -1006,7 +1006,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T16:36:31.412835+00:00"
+    "fetched": "2026-12-30T16:58:09.442253+00:00"
   },
   "us": {
     "data": [
@@ -1017,21 +1017,15 @@
         "source": "BBC News"
       },
       {
+        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T16:12:12+00:00",
+        "source": "BBC News"
+      },
+      {
         "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
         "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-30T06:10:02+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "Cuba backlash at UN meeting puts distance between US and European allies",
-        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T01:33:11+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
-        "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T15:03:20+00:00",
         "source": "BBC News"
       },
       {
@@ -1041,13 +1035,19 @@
         "source": "BBC News"
       },
       {
+        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T15:32:19+00:00",
+        "source": "BBC News"
+      },
+      {
         "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
         "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-30T12:01:59+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T16:36:31.412835+00:00"
+    "fetched": "2026-12-30T16:58:09.442253+00:00"
   },
   "technology": {
     "data": [
@@ -1088,7 +1088,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T16:36:31.412835+00:00"
+    "fetched": "2026-12-30T16:58:09.442253+00:00"
   },
   "business": {
     "data": [
@@ -1129,7 +1129,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T16:36:31.412835+00:00"
+    "fetched": "2026-12-30T16:58:09.442253+00:00"
   },
   "football": {
     "data": [
@@ -1175,57 +1175,56 @@
   "_news_rotation": {
     "world": [
       "cubans tell of anxiety and fears over what could follow us strikes",
-      "google says cutting-edge ai code stolen in christmas hack",
       "russia and ukraine carry out deadly strikes ahead of new year ceasefire",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
-      "cuba 'will not kneel before the empire', president díaz-canel says"
+      "cuba 'will not kneel before the empire', president díaz-canel says",
+      "bishop says more than 30 christians beheaded in mozambique"
     ],
     "us": [
-      "'huge disappointment' or 'very hopeful': how americans feel about cuba strikes",
       "trump says us talking to cuba 'on daily basis' after strikes",
       "cuba should have 'democracy at all costs', fidel castro's exiled daughter tells bbc",
-      "cuba backlash at un meeting puts distance between us and european allies"
+      "cuba 'will not kneel before the empire', president díaz-canel says"
     ],
     "chelsea": [
-      "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
       "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
       "espn scoutcenter: chelsea midfield targets for january transfer window",
       "january transfer window preview: what do europe's big clubs need?",
       "chelsea ban players and staff from fantasy premier league - sources",
-      "xabi alonso: joão pedro is one of the best strikers in the world"
+      "xabi alonso: joão pedro is one of the best strikers in the world",
+      "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry"
     ],
     "football": [
-      "seattle signs uswnt's cooper in record transfer between nwsl clubs",
       "manchester city need a january fix, but who would join them now?",
       "donnarumma benched, replacement rulli shines in man city draw at everton",
       "santos goalkeeper diógenes missing after boat accident near rio de janeiro",
       "sources: kansas city trades championship run hero haley hopkins to orlando",
-      "pochettino hints balogun ban u-turn wasn't due to trump"
+      "pochettino hints balogun ban u-turn wasn't due to trump",
+      "seattle signs uswnt's cooper in record transfer between nwsl clubs"
     ],
     "technology": [
-      "german voice actors who fear being dubbed out of existence by ai",
-      "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "singapore becomes first country to charge megaspeed in nvidia chip scandal",
-      "indian courts have more than 50 million pending cases - can ai help?"
+      "indian courts have more than 50 million pending cases - can ai help?",
+      "german voice actors who fear being dubbed out of existence by ai",
+      "google says cutting-edge ai code stolen in christmas hack"
     ],
     "business": [
-      "india's biggest corporate feuds that went public in 2026",
-      "discount retailer poundstretcher on brink of administration",
       "google says cutting-edge ai code stolen in christmas hack",
       "the end of the world? why some experts are worried - and others aren't",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio"
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "india's biggest corporate feuds that went public in 2026",
+      "discount retailer poundstretcher on brink of administration"
     ]
   },
   "_match_news_rotation": [
-    "xabi alonso: joão pedro is one of the best strikers in the world",
     "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
     "espn scoutcenter: chelsea midfield targets for january transfer window",
     "january transfer window preview: what do europe's big clubs need?",
     "chelsea ban players and staff from fantasy premier league - sources",
-    "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'"
+    "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
+    "xabi alonso: joão pedro is one of the best strikers in the world"
   ],
   "_match_stats_rendered_at": "2026-12-30T15:36:23.798833+00:00"
 }
