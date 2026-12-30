@@ -222,7 +222,7 @@
         "losses": 10
       }
     ],
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "results": {
     "data": [
@@ -563,7 +563,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "roster": {
     "data": {
@@ -924,20 +924,26 @@
       "339879": "Jamie Gittens",
       "376481": "Estêvão"
     },
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "chelsea": {
     "data": [
       {
-        "title": "January transfer window preview: What do Europe's big clubs need?",
-        "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-        "published": "2026-12-30T10:15:18Z",
+        "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
+        "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+        "published": "2026-12-30T13:04:22Z",
         "source": "ESPN"
       },
       {
         "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
         "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
-        "published": "2026-12-30T07:58:35Z",
+        "published": "2026-12-30T13:03:45Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "January transfer window preview: What do Europe's big clubs need?",
+        "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+        "published": "2026-12-30T10:57:55Z",
         "source": "ESPN"
       },
       {
@@ -957,15 +963,9 @@
         "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
         "published": "2026-12-27T22:25:32Z",
         "source": "ESPN"
-      },
-      {
-        "title": "Chelsea's João Pedro nets sublime hat trick on return to sink Coventry",
-        "url": "",
-        "published": "2026-12-27T23:04:54Z",
-        "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "world": {
     "data": [
@@ -984,7 +984,13 @@
       {
         "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T11:29:11+00:00",
+        "published": "2026-12-30T13:14:06+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T15:10:12+00:00",
         "source": "BBC News"
       },
       {
@@ -994,19 +1000,13 @@
         "source": "BBC News"
       },
       {
-        "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-        "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T08:25:19+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "The end of the world? Why some experts are worried - and others aren't",
-        "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T01:03:49+00:00",
+        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T15:32:19+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "us": {
     "data": [
@@ -1041,16 +1041,22 @@
         "source": "BBC News"
       },
       {
-        "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+        "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
         "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T02:28:36+00:00",
+        "published": "2026-12-30T12:01:59+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "technology": {
     "data": [
+      {
+        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T15:32:19+00:00",
+        "source": "BBC News"
+      },
       {
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
         "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -1080,18 +1086,18 @@
         "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-26T00:15:05+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "China warns of global economic chaos over US chip law",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-25T14:01:20+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "business": {
     "data": [
+      {
+        "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T15:10:12+00:00",
+        "source": "BBC News"
+      },
       {
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
         "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -1121,15 +1127,9 @@
         "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-28T09:25:52+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-28T08:29:23+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T11:52:50.997957+00:00"
+    "fetched": "2026-12-30T15:36:23.798833+00:00"
   },
   "football": {
     "data": [
@@ -1177,51 +1177,53 @@
       "cubans tell of anxiety and fears over what could follow us strikes",
       "trump says us talking to cuba 'on daily basis' after strikes",
       "google says cutting-edge ai code stolen in christmas hack",
-      "russia and ukraine carry out deadly strikes ahead of new year ceasefire"
+      "russia and ukraine carry out deadly strikes ahead of new year ceasefire",
+      "boss of gucci owner apologises after saying they 'milk' big spenders like cows"
     ],
     "us": [
       "'huge disappointment' or 'very hopeful': how americans feel about cuba strikes",
-      "four dead after storms in us northeast as west coast braces for severe weather",
-      "trump says us talking to cuba 'on daily basis' after strikes"
+      "trump says us talking to cuba 'on daily basis' after strikes",
+      "cuba should have 'democracy at all costs', fidel castro's exiled daughter tells bbc"
     ],
     "chelsea": [
       "xabi alonso: joão pedro is one of the best strikers in the world",
       "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
-      "chelsea's joão pedro nets sublime hat trick on return to sink coventry",
       "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
       "espn scoutcenter: chelsea midfield targets for january transfer window",
-      "january transfer window preview: what do europe's big clubs need?"
+      "january transfer window preview: what do europe's big clubs need?",
+      "chelsea ban players and staff from fantasy premier league - sources"
     ],
     "football": [
       "pochettino hints balogun ban u-turn wasn't due to trump",
       "seattle signs uswnt's cooper in record transfer between nwsl clubs",
       "manchester city need a january fix, but who would join them now?",
       "donnarumma benched, replacement rulli shines in man city draw at everton",
-      "santos goalkeeper diógenes missing after boat accident near rio de janeiro"
+      "santos goalkeeper diógenes missing after boat accident near rio de janeiro",
+      "sources: kansas city trades championship run hero haley hopkins to orlando"
     ],
     "technology": [
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
       "german voice actors who fear being dubbed out of existence by ai",
       "google says cutting-edge ai code stolen in christmas hack",
-      "china warns of global economic chaos over us chip law"
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "google says cutting-edge ai code stolen in christmas hack",
-      "the end of the world? why some experts are worried - and others aren't",
       "'i'm not a size 10!' - your rights to return christmas presents",
-      "trump says he will not sign bill that puts tight limits on ai chip exports",
       "india's biggest corporate feuds that went public in 2026",
-      "discount retailer poundstretcher on brink of administration"
+      "discount retailer poundstretcher on brink of administration",
+      "google says cutting-edge ai code stolen in christmas hack",
+      "the end of the world? why some experts are worried - and others aren't"
     ]
   },
   "_match_news_rotation": [
     "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
     "xabi alonso: joão pedro is one of the best strikers in the world",
     "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
-    "chelsea's joão pedro nets sublime hat trick on return to sink coventry",
     "espn scoutcenter: chelsea midfield targets for january transfer window",
-    "january transfer window preview: what do europe's big clubs need?"
-  ]
+    "january transfer window preview: what do europe's big clubs need?",
+    "chelsea ban players and staff from fantasy premier league - sources"
+  ],
+  "_match_stats_rendered_at": "2026-12-30T15:36:23.798833+00:00"
 }
