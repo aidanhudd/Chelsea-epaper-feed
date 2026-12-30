@@ -222,7 +222,7 @@
         "losses": 10
       }
     ],
-    "fetched": "2026-12-30T15:36:23.798833+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "results": {
     "data": [
@@ -563,7 +563,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-30T15:36:23.798833+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-30T15:36:23.798833+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-30T15:36:23.798833+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "roster": {
     "data": {
@@ -924,20 +924,26 @@
       "339879": "Jamie Gittens",
       "376481": "Estêvão"
     },
-    "fetched": "2026-12-30T15:36:23.798833+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "chelsea": {
     "data": [
       {
+        "title": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham",
+        "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+        "published": "2026-12-30T19:00:36Z",
+        "source": "ESPN"
+      },
+      {
         "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
         "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
-        "published": "2026-12-30T13:04:22Z",
+        "published": "2026-12-30T17:25:31Z",
         "source": "ESPN"
       },
       {
         "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
         "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
-        "published": "2026-12-30T13:03:45Z",
+        "published": "2026-12-30T17:32:55Z",
         "source": "ESPN"
       },
       {
@@ -957,15 +963,9 @@
         "url": "https://www.espn.com/soccer/story/_/id/50899426/chelsea-joao-pedro-xabi-alonso-premier-league",
         "published": "2026-12-28T10:58:20Z",
         "source": "ESPN"
-      },
-      {
-        "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' after boos at Coventry",
-        "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
-        "published": "2026-12-27T22:25:32Z",
-        "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T16:58:09.442253+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "world": {
     "data": [
@@ -976,15 +976,15 @@
         "source": "BBC News"
       },
       {
-        "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-        "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T21:34:32+00:00",
+        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T18:49:24+00:00",
         "source": "BBC News"
       },
       {
         "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T16:25:19+00:00",
+        "published": "2026-12-30T17:46:28+00:00",
         "source": "BBC News"
       },
       {
@@ -1000,13 +1000,13 @@
         "source": "BBC News"
       },
       {
-        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T15:32:19+00:00",
+        "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T18:09:22+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T16:58:09.442253+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "us": {
     "data": [
@@ -1017,40 +1017,46 @@
         "source": "BBC News"
       },
       {
+        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T18:49:24+00:00",
+        "source": "BBC News"
+      },
+      {
         "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
         "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-30T16:12:12+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-        "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T06:10:02+00:00",
+        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T18:02:06+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T10:47:35+00:00",
+        "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T18:09:22+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T15:32:19+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T12:01:59+00:00",
+        "title": "Car leaves path of destruction in Colorado craft store crash",
+        "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T17:22:24+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T16:58:09.442253+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "technology": {
     "data": [
+      {
+        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T18:02:06+00:00",
+        "source": "BBC News"
+      },
       {
         "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
         "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
@@ -1080,15 +1086,9 @@
         "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-28T00:20:31+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "German voice actors who fear being dubbed out of existence by AI",
-        "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-26T00:15:05+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T16:58:09.442253+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "business": {
     "data": [
@@ -1129,7 +1129,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T16:58:09.442253+00:00"
+    "fetched": "2026-12-30T19:29:44.786899+00:00"
   },
   "football": {
     "data": [
@@ -1174,16 +1174,16 @@
   },
   "_news_rotation": {
     "world": [
-      "cubans tell of anxiety and fears over what could follow us strikes",
       "russia and ukraine carry out deadly strikes ahead of new year ceasefire",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
       "cuba 'will not kneel before the empire', president díaz-canel says",
-      "bishop says more than 30 christians beheaded in mozambique"
+      "bishop says more than 30 christians beheaded in mozambique",
+      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack"
     ],
     "us": [
       "trump says us talking to cuba 'on daily basis' after strikes",
-      "cuba should have 'democracy at all costs', fidel castro's exiled daughter tells bbc",
-      "cuba 'will not kneel before the empire', president díaz-canel says"
+      "cuba 'will not kneel before the empire', president díaz-canel says",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement"
     ],
     "chelsea": [
       "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
@@ -1191,40 +1191,39 @@
       "january transfer window preview: what do europe's big clubs need?",
       "chelsea ban players and staff from fantasy premier league - sources",
       "xabi alonso: joão pedro is one of the best strikers in the world",
-      "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry"
+      "premier league live updates: man united host sunderland, arsenal visit fulham"
     ],
     "football": [
-      "manchester city need a january fix, but who would join them now?",
       "donnarumma benched, replacement rulli shines in man city draw at everton",
       "santos goalkeeper diógenes missing after boat accident near rio de janeiro",
       "sources: kansas city trades championship run hero haley hopkins to orlando",
       "pochettino hints balogun ban u-turn wasn't due to trump",
-      "seattle signs uswnt's cooper in record transfer between nwsl clubs"
+      "seattle signs uswnt's cooper in record transfer between nwsl clubs",
+      "manchester city need a january fix, but who would join them now?"
     ],
     "technology": [
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
-      "german voice actors who fear being dubbed out of existence by ai",
-      "google says cutting-edge ai code stolen in christmas hack"
+      "google says cutting-edge ai code stolen in christmas hack",
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "google says cutting-edge ai code stolen in christmas hack",
-      "the end of the world? why some experts are worried - and others aren't",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "india's biggest corporate feuds that went public in 2026",
-      "discount retailer poundstretcher on brink of administration"
+      "discount retailer poundstretcher on brink of administration",
+      "google says cutting-edge ai code stolen in christmas hack",
+      "the end of the world? why some experts are worried - and others aren't"
     ]
   },
   "_match_news_rotation": [
-    "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
     "espn scoutcenter: chelsea midfield targets for january transfer window",
     "january transfer window preview: what do europe's big clubs need?",
     "chelsea ban players and staff from fantasy premier league - sources",
     "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
-    "xabi alonso: joão pedro is one of the best strikers in the world"
+    "xabi alonso: joão pedro is one of the best strikers in the world",
+    "premier league live updates: man united host sunderland, arsenal visit fulham"
   ],
-  "_match_stats_rendered_at": "2026-12-30T15:36:23.798833+00:00"
+  "_match_stats_rendered_at": "2026-12-30T19:29:44.786899+00:00"
 }
