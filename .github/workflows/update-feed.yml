@@ -36,6 +36,40 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Catch up overdue Chelsea statistics
+        if: env.NEWS_ONLY == 'true'
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          try:
+              cache = json.loads(Path("dashboard-cache.json").read_text())
+              # All five sports feeds are refreshed on a full run only.
+              # The oldest feed must be recent enough to skip the catch-up.
+              stamps = [
+                  datetime.fromisoformat(cache[key]["fetched"].replace("Z", "+00:00"))
+                  for key in ("standings", "results", "fixtures", "leaders", "roster")
+              ]
+              # Once available, the full-render timestamp also catches a failed page build.
+              if cache.get("_match_stats_rendered_at"):
+                  stamps.append(datetime.fromisoformat(cache["_match_stats_rendered_at"].replace("Z", "+00:00")))
+              oldest = min(stamps)
+              age = datetime.now(timezone.utc) - oldest
+              overdue = age >= timedelta(hours=2) or age < timedelta(0)
+              overdue = overdue or not Path("dashboard-pages/match-centre/index.html").is_file()
+              overdue = overdue or not Path("chelsea.json").is_file()
+              print(f"Oldest Chelsea statistics: {age}; catch-up needed: {overdue}")
+          except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+              overdue = True
+              print(f"No reliable statistics timestamp ({exc}); running full refresh")
+
+          if overdue:
+              with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as env:
+                  env.write("NEWS_ONLY=false\n")
+              print("Chelsea statistics are overdue; upgrading this news run to a full update.")
+          PY
       - name: Build chelsea.json
         if: env.NEWS_ONLY != 'true'
         run: node scripts/update.js

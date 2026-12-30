@@ -288,6 +288,7 @@ header{height:55px;display:flex;align-items:center;justify-content:space-between
 <div class="leaders"><div class="leader"><div><small>PL TOP SCORER</small><strong>{g}</strong></div><em>{gv}</em></div><div class="leader"><div><small>PL TOP ASSISTS</small><strong>{a}</strong></div><em>{av}</em></div></div></section></div>
 {newsbar}<div class="footer"><span>ESPN · TheSportsDB fallback · Indiana time</span><span>{h(source_state(["standings","results","fixtures","roster","leaders","chelsea"]))}</span></div>"""
     save("match-centre",page("Chelsea Match Centre",css,body))
+    cache["_match_stats_rendered_at"]=NOW.isoformat()
     save_match_rotation(match_history)
 def render_news():
     def article(item,tag):
