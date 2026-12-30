@@ -5,10 +5,10 @@
         "id": "359",
         "team": "Arsenal",
         "rank": 1,
-        "points": 38,
-        "gamesPlayed": 17,
-        "pointDifferential": 14,
-        "wins": 11,
+        "points": 41,
+        "gamesPlayed": 18,
+        "pointDifferential": 15,
+        "wins": 12,
         "ties": 5,
         "losses": 1
       },
@@ -57,25 +57,25 @@
         "losses": 3
       },
       {
+        "id": "337",
+        "team": "Brentford",
+        "rank": 6,
+        "points": 29,
+        "gamesPlayed": 18,
+        "pointDifferential": 14,
+        "wins": 7,
+        "ties": 8,
+        "losses": 3
+      },
+      {
         "id": "362",
         "team": "Aston Villa",
-        "rank": 6,
+        "rank": 7,
         "points": 28,
         "gamesPlayed": 17,
         "pointDifferential": 8,
         "wins": 7,
         "ties": 7,
-        "losses": 3
-      },
-      {
-        "id": "337",
-        "team": "Brentford",
-        "rank": 7,
-        "points": 26,
-        "gamesPlayed": 17,
-        "pointDifferential": 12,
-        "wins": 6,
-        "ties": 8,
         "losses": 3
       },
       {
@@ -93,17 +93,28 @@
         "id": "361",
         "team": "Newcastle United",
         "rank": 9,
-        "points": 25,
-        "gamesPlayed": 17,
+        "points": 26,
+        "gamesPlayed": 18,
         "pointDifferential": 3,
         "wins": 7,
-        "ties": 4,
+        "ties": 5,
+        "losses": 6
+      },
+      {
+        "id": "349",
+        "team": "AFC Bournemouth",
+        "rank": 10,
+        "points": 26,
+        "gamesPlayed": 18,
+        "pointDifferential": 1,
+        "wins": 7,
+        "ties": 5,
         "losses": 6
       },
       {
         "id": "306",
         "team": "Hull City",
-        "rank": 10,
+        "rank": 11,
         "points": 25,
         "gamesPlayed": 18,
         "pointDifferential": 1,
@@ -114,7 +125,7 @@
       {
         "id": "367",
         "team": "Tottenham Hotspur",
-        "rank": 11,
+        "rank": 12,
         "points": 24,
         "gamesPlayed": 18,
         "pointDifferential": 1,
@@ -123,20 +134,20 @@
         "losses": 6
       },
       {
-        "id": "349",
-        "team": "AFC Bournemouth",
-        "rank": 12,
-        "points": 23,
-        "gamesPlayed": 17,
-        "pointDifferential": -1,
-        "wins": 6,
-        "ties": 5,
-        "losses": 6
+        "id": "393",
+        "team": "Nottingham Forest",
+        "rank": 13,
+        "points": 19,
+        "gamesPlayed": 18,
+        "pointDifferential": -6,
+        "wins": 4,
+        "ties": 7,
+        "losses": 7
       },
       {
         "id": "368",
         "team": "Everton",
-        "rank": 13,
+        "rank": 14,
         "points": 19,
         "gamesPlayed": 18,
         "pointDifferential": -7,
@@ -145,84 +156,73 @@
         "losses": 7
       },
       {
-        "id": "393",
-        "team": "Nottingham Forest",
-        "rank": 14,
-        "points": 18,
-        "gamesPlayed": 17,
-        "pointDifferential": -6,
+        "id": "360",
+        "team": "Manchester United",
+        "rank": 15,
+        "points": 17,
+        "gamesPlayed": 18,
+        "pointDifferential": -10,
         "wins": 4,
-        "ties": 6,
-        "losses": 7
+        "ties": 5,
+        "losses": 9
       },
       {
         "id": "366",
         "team": "Sunderland",
-        "rank": 15,
+        "rank": 16,
         "points": 17,
-        "gamesPlayed": 17,
-        "pointDifferential": -9,
+        "gamesPlayed": 18,
+        "pointDifferential": -11,
         "wins": 4,
         "ties": 5,
-        "losses": 8
+        "losses": 9
       },
       {
         "id": "388",
         "team": "Coventry City",
-        "rank": 16,
+        "rank": 17,
         "points": 16,
-        "gamesPlayed": 17,
-        "pointDifferential": -19,
+        "gamesPlayed": 18,
+        "pointDifferential": -21,
         "wins": 5,
         "ties": 1,
-        "losses": 11
-      },
-      {
-        "id": "360",
-        "team": "Manchester United",
-        "rank": 17,
-        "points": 14,
-        "gamesPlayed": 17,
-        "pointDifferential": -12,
-        "wins": 3,
-        "ties": 5,
-        "losses": 9
+        "losses": 12
       },
       {
         "id": "370",
         "team": "Fulham",
         "rank": 18,
         "points": 13,
-        "gamesPlayed": 17,
-        "pointDifferential": -12,
+        "gamesPlayed": 18,
+        "pointDifferential": -13,
         "wins": 2,
         "ties": 7,
-        "losses": 8
-      },
-      {
-        "id": "384",
-        "team": "Crystal Palace",
-        "rank": 19,
-        "points": 13,
-        "gamesPlayed": 17,
-        "pointDifferential": -16,
-        "wins": 3,
-        "ties": 4,
-        "losses": 10
+        "losses": 9
       },
       {
         "id": "373",
         "team": "Ipswich Town",
-        "rank": 20,
+        "rank": 19,
         "points": 13,
         "gamesPlayed": 17,
         "pointDifferential": -17,
         "wins": 3,
         "ties": 4,
         "losses": 10
+      },
+      {
+        "id": "384",
+        "team": "Crystal Palace",
+        "rank": 20,
+        "points": 13,
+        "gamesPlayed": 18,
+        "pointDifferential": -18,
+        "wins": 3,
+        "ties": 4,
+        "losses": 11
       }
     ],
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "results": {
     "data": [
@@ -563,7 +563,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "fixtures": {
     "data": [
@@ -572,10 +572,10 @@
         "timeValid": true,
         "opponent": "Ipswich Town",
         "home": false,
-        "score": null,
-        "oppScore": null,
+        "score": 2,
+        "oppScore": 0,
         "completed": false,
-        "status": "STATUS_SCHEDULED",
+        "status": "STATUS_SECOND_HALF",
         "winner": false,
         "oppWinner": false,
         "league": "English Premier League",
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "roster": {
     "data": {
@@ -924,14 +924,14 @@
       "339879": "Jamie Gittens",
       "376481": "Estêvão"
     },
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "chelsea": {
     "data": [
       {
-        "title": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham",
+        "title": "Premier League live updates: Villa lead Liverpool, Man United win again",
         "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
-        "published": "2026-12-30T19:00:36Z",
+        "published": "2026-12-30T21:29:29Z",
         "source": "ESPN"
       },
       {
@@ -965,10 +965,16 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "world": {
     "data": [
+      {
+        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T21:03:27+00:00",
+        "source": "BBC News"
+      },
       {
         "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
         "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
@@ -979,12 +985,6 @@
         "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
         "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-30T18:49:24+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T17:46:28+00:00",
         "source": "BBC News"
       },
       {
@@ -994,32 +994,32 @@
         "source": "BBC News"
       },
       {
+        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T18:02:06+00:00",
+        "source": "BBC News"
+      },
+      {
         "title": "Bishop says more than 30 Christians beheaded in Mozambique",
         "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-30T15:35:16+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T18:09:22+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "us": {
     "data": [
       {
-        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T07:34:28+00:00",
-        "source": "BBC News"
-      },
-      {
         "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
         "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-30T18:49:24+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Watch: On the ground in Cuba after US strikes",
+        "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T19:59:03+00:00",
         "source": "BBC News"
       },
       {
@@ -1029,9 +1029,9 @@
         "source": "BBC News"
       },
       {
-        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T18:02:06+00:00",
+        "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
+        "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T21:04:48+00:00",
         "source": "BBC News"
       },
       {
@@ -1041,13 +1041,13 @@
         "source": "BBC News"
       },
       {
-        "title": "Car leaves path of destruction in Colorado craft store crash",
-        "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T17:22:24+00:00",
+        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T18:02:06+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "technology": {
     "data": [
@@ -1088,7 +1088,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "business": {
     "data": [
@@ -1129,7 +1129,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T19:29:44.786899+00:00"
+    "fetched": "2026-12-30T21:44:25.676416+00:00"
   },
   "football": {
     "data": [
@@ -1174,16 +1174,16 @@
   },
   "_news_rotation": {
     "world": [
-      "russia and ukraine carry out deadly strikes ahead of new year ceasefire",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
       "cuba 'will not kneel before the empire', president díaz-canel says",
       "bishop says more than 30 christians beheaded in mozambique",
-      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack"
+      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
+      "second 48-hour ceasefire between ukraine and russia takes effect"
     ],
     "us": [
-      "trump says us talking to cuba 'on daily basis' after strikes",
       "cuba 'will not kneel before the empire', president díaz-canel says",
-      "snapchat owner agrees to pay up to $500m in us child safety settlement"
+      "snapchat owner agrees to pay up to $500m in us child safety settlement",
+      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack"
     ],
     "chelsea": [
       "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
@@ -1191,30 +1191,31 @@
       "january transfer window preview: what do europe's big clubs need?",
       "chelsea ban players and staff from fantasy premier league - sources",
       "xabi alonso: joão pedro is one of the best strikers in the world",
-      "premier league live updates: man united host sunderland, arsenal visit fulham"
+      "premier league live updates: villa lead liverpool, man united win again"
     ],
     "football": [
-      "donnarumma benched, replacement rulli shines in man city draw at everton",
       "santos goalkeeper diógenes missing after boat accident near rio de janeiro",
       "sources: kansas city trades championship run hero haley hopkins to orlando",
       "pochettino hints balogun ban u-turn wasn't due to trump",
       "seattle signs uswnt's cooper in record transfer between nwsl clubs",
-      "manchester city need a january fix, but who would join them now?"
+      "manchester city need a january fix, but who would join them now?",
+      "donnarumma benched, replacement rulli shines in man city draw at everton"
     ],
     "technology": [
-      "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
       "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement",
+      "singapore becomes first country to charge megaspeed in nvidia chip scandal"
     ],
     "business": [
-      "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "india's biggest corporate feuds that went public in 2026",
       "discount retailer poundstretcher on brink of administration",
       "google says cutting-edge ai code stolen in christmas hack",
-      "the end of the world? why some experts are worried - and others aren't"
+      "the end of the world? why some experts are worried - and others aren't",
+      "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio"
     ]
   },
   "_match_news_rotation": [
@@ -1223,7 +1224,7 @@
     "chelsea ban players and staff from fantasy premier league - sources",
     "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
     "xabi alonso: joão pedro is one of the best strikers in the world",
-    "premier league live updates: man united host sunderland, arsenal visit fulham"
+    "premier league live updates: villa lead liverpool, man united win again"
   ],
-  "_match_stats_rendered_at": "2026-12-30T19:29:44.786899+00:00"
+  "_match_stats_rendered_at": "2026-12-30T21:44:25.676416+00:00"
 }
