@@ -930,9 +930,9 @@
   "chelsea": {
     "data": [
       {
-        "title": "Chelsea thump Ipswich, Moisés Caicedo scores twice",
-        "url": "",
-        "published": "2026-12-30T22:25:22Z",
+        "title": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham",
+        "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+        "published": "2026-12-30T17:29:21Z",
         "source": "ESPN"
       },
       {
@@ -966,7 +966,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T23:00:33.858211+00:00"
+    "fetched": "2026-12-30T23:30:34.687568+00:00"
   },
   "world": {
     "data": [
@@ -1007,7 +1007,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T23:00:33.858211+00:00"
+    "fetched": "2026-12-30T23:30:34.687568+00:00"
   },
   "us": {
     "data": [
@@ -1048,7 +1048,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T23:00:33.858211+00:00"
+    "fetched": "2026-12-30T23:30:34.687568+00:00"
   },
   "technology": {
     "data": [
@@ -1089,7 +1089,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T23:00:33.858211+00:00"
+    "fetched": "2026-12-30T23:30:34.687568+00:00"
   },
   "business": {
     "data": [
@@ -1130,65 +1130,65 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T23:00:33.858211+00:00"
+    "fetched": "2026-12-30T23:30:34.687568+00:00"
   },
   "football": {
     "data": [
       {
-        "title": "Manchester City need a January fix, but who would join them now?",
-        "url": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
-        "published": "2026-12-29T18:40:18-05:00",
+        "title": "After a frustrating year, Man United finally have reason for hope in 2027",
+        "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
+        "published": "2026-12-30T18:22:55-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Donnarumma benched, replacement Rulli shines in Man City draw at Everton",
-        "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-        "published": "2026-12-29T22:44:05-05:00",
+        "title": "Man United's January transfers: What do they need, and which players will leave?",
+        "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
+        "published": "2026-12-30T18:22:55-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Santos goalkeeper Diógenes missing after boat accident near Rio de Janeiro",
-        "url": "https://www.espn.com/soccer/story/_/id/50916199/santos-goalkeeper-diogenes-missing-boat-accident",
-        "published": "2026-12-29T22:44:05-05:00",
+        "title": "Pochettino: Man United still need signings despite easing relegation fears",
+        "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+        "published": "2026-12-30T18:24:37-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump",
-        "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
-        "published": "2026-12-29T22:44:05-05:00",
+        "title": "Liverpool score 5 in historic comeback win at 10-man Aston Villa",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401879194",
+        "published": "2026-12-30T18:24:37-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Seattle signs USWNT's Cooper in record transfer between NWSL clubs",
-        "url": "https://www.espn.com/soccer/story/_/id/50911258/seattle-reign-michelle-cooper-transfer-record-usa-kansas-city",
-        "published": "2026-12-29T22:44:04-05:00",
+        "title": "Arsenal extend lead, Raya's brilliant throw helps to beat Fulham",
+        "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
+        "published": "2026-12-30T18:24:37-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Sources: Kansas City trades championship run hero Haley Hopkins to Orlando",
-        "url": "https://www.espn.com/soccer/story/_/id/50915660/kansas-city-trades-championship-run-hero-haley-hopkins-orlando",
-        "published": "2026-12-29T22:44:05-05:00",
+        "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
+        "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others",
+        "published": "2026-12-30T18:24:37-05:00",
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T07:52:27.571665+00:00"
+    "fetched": "2026-12-30T23:30:34.687568+00:00"
   },
   "_news_rotation": {
     "world": [
-      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
       "second 48-hour ceasefire between ukraine and russia takes effect",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
       "cuba 'will not kneel before the empire', president díaz-canel says",
-      "bishop says more than 30 christians beheaded in mozambique"
+      "bishop says more than 30 christians beheaded in mozambique",
+      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack"
     ],
     "us": [
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
       "watch: on the ground in cuba after us strikes",
       "judge rebuffs concerns about outside influence in lindsay clancy retrial",
       "california reels from another winter storm as new year's parade faces uncertainty",
-      "cuba 'will not kneel before the empire', president díaz-canel says"
+      "cuba 'will not kneel before the empire', president díaz-canel says",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement"
     ],
     "chelsea": [
       "espn scoutcenter: chelsea midfield targets for january transfer window",
@@ -1196,31 +1196,26 @@
       "chelsea ban players and staff from fantasy premier league - sources",
       "xabi alonso: joão pedro is one of the best strikers in the world",
       "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
-      "chelsea thump ipswich, moisés caicedo scores twice"
+      "premier league live updates: man united host sunderland, arsenal visit fulham"
     ],
     "football": [
-      "manchester city need a january fix, but who would join them now?",
-      "donnarumma benched, replacement rulli shines in man city draw at everton",
-      "santos goalkeeper diógenes missing after boat accident near rio de janeiro",
-      "sources: kansas city trades championship run hero haley hopkins to orlando",
-      "pochettino hints balogun ban u-turn wasn't due to trump",
-      "seattle signs uswnt's cooper in record transfer between nwsl clubs"
+      "after a frustrating year, man united finally have reason for hope in 2027"
     ],
     "technology": [
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
-      "google says cutting-edge ai code stolen in christmas hack"
+      "google says cutting-edge ai code stolen in christmas hack",
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "google says cutting-edge ai code stolen in christmas hack",
-      "the end of the world? why some experts are worried - and others aren't",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "india's biggest corporate feuds that went public in 2026",
-      "discount retailer poundstretcher on brink of administration"
+      "discount retailer poundstretcher on brink of administration",
+      "google says cutting-edge ai code stolen in christmas hack",
+      "the end of the world? why some experts are worried - and others aren't"
     ]
   },
   "_match_news_rotation": [
@@ -1229,7 +1224,7 @@
     "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
     "xabi alonso: joão pedro is one of the best strikers in the world",
     "espn scoutcenter: chelsea midfield targets for january transfer window",
-    "chelsea thump ipswich, moisés caicedo scores twice"
+    "premier league live updates: man united host sunderland, arsenal visit fulham"
   ],
   "_match_stats_rendered_at": "2026-12-30T22:02:39.392805+00:00"
 }
