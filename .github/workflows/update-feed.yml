@@ -5,7 +5,16 @@ on:
     - cron: "17 */2 * * *"   # full Chelsea and news update every 2 hours
     - cron: "17 1-23/2 * * *" # news only, on odd UTC hours
     - cron: "47 * * * *"      # news only, half past each scheduled :17 update
-  workflow_dispatch:          # run by hand from the Actions tab
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = all data; auto = news plus overdue Chelsea statistics"
+        type: choice
+        options:
+          - full
+          - auto
+        default: full
+        required: true
   push:
     branches: [main]
     paths:
@@ -17,7 +26,7 @@ on:
 env:
   TEAM_ID: "133610"
   FEED_TZ: "America/Indiana/Indianapolis"
-  NEWS_ONLY: ${{ github.event_name == 'schedule' && github.event.schedule != '17 */2 * * *' }}
+  NEWS_ONLY: ${{ (github.event_name == 'schedule' && github.event.schedule != '17 */2 * * *') || (github.event_name == 'workflow_dispatch' && inputs.mode == 'auto') }}
 
 permissions:
   contents: write
