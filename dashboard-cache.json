@@ -965,14 +965,14 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T07:52:27.571665+00:00"
   },
   "world": {
     "data": [
       {
-        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T01:21:28+00:00",
+        "published": "2026-12-30T07:34:28+00:00",
         "source": "BBC News"
       },
       {
@@ -990,13 +990,13 @@
       {
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
         "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T02:07:18+00:00",
+        "published": "2026-12-30T03:43:45+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+        "title": "Adoption rights campaigner Philomena Lee dies",
         "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T00:47:02+00:00",
+        "published": "2026-12-30T05:07:00+00:00",
         "source": "BBC News"
       },
       {
@@ -1006,7 +1006,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T07:52:27.571665+00:00"
   },
   "us": {
     "data": [
@@ -1047,14 +1047,14 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T07:52:27.571665+00:00"
   },
   "technology": {
     "data": [
       {
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
         "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T02:07:18+00:00",
+        "published": "2026-12-30T03:43:45+00:00",
         "source": "BBC News"
       },
       {
@@ -1088,20 +1088,26 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T07:52:27.571665+00:00"
   },
   "business": {
     "data": [
       {
-        "title": "Discount retailer Poundstretcher on brink of administration",
-        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-29T16:18:28+00:00",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T03:43:45+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T02:07:18+00:00",
+        "title": "The end of the world? Why some experts are worried - and others aren't",
+        "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30T01:03:49+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Discount retailer Poundstretcher on brink of administration",
+        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T16:18:28+00:00",
         "source": "BBC News"
       },
       {
@@ -1121,97 +1127,92 @@
         "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-28T08:29:23+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-28T03:37:58+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-30T02:41:23.611799+00:00"
+    "fetched": "2026-12-30T07:52:27.571665+00:00"
   },
   "football": {
     "data": [
       {
-        "title": "Follow live: Man City riding high in push to the top of Premier League table",
-        "url": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton",
-        "published": "2026-12-29T15:08:16-05:00",
+        "title": "Manchester City need a January fix, but who would join them now?",
+        "url": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
+        "published": "2026-12-29T18:40:18-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Maresca drops Man City goalkeeper Donnarumma after series of errors",
+        "title": "Donnarumma benched, replacement Rulli shines in Man City draw at Everton",
         "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-        "published": "2026-12-29T15:20:53-05:00",
+        "published": "2026-12-29T22:44:05-05:00",
+        "source": "ESPN"
+      },
+      {
+        "title": "Santos goalkeeper Diógenes missing after boat accident near Rio de Janeiro",
+        "url": "https://www.espn.com/soccer/story/_/id/50916199/santos-goalkeeper-diogenes-missing-boat-accident",
+        "published": "2026-12-29T22:44:05-05:00",
         "source": "ESPN"
       },
       {
         "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump",
         "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
-        "published": "2026-12-29T15:20:53-05:00",
+        "published": "2026-12-29T22:44:05-05:00",
         "source": "ESPN"
       },
       {
         "title": "Seattle signs USWNT's Cooper in record transfer between NWSL clubs",
         "url": "https://www.espn.com/soccer/story/_/id/50911258/seattle-reign-michelle-cooper-transfer-record-usa-kansas-city",
-        "published": "2026-12-29T15:20:53-05:00",
+        "published": "2026-12-29T22:44:04-05:00",
         "source": "ESPN"
       },
       {
-        "title": "10-man Wrexham dealt blow to playoff hopes after loss to Blackburn",
-        "url": "https://www.espn.com/soccer/report/_/gameId/401879666",
-        "published": "2026-12-29T15:20:53-05:00",
-        "source": "ESPN"
-      },
-      {
-        "title": "Sporting KC appoints reigning Dutch coach of the year Schreuder",
-        "url": "https://www.espn.com/soccer/story/_/id/50910773/mls-sporting-kansas-city-coach-dick-schreuder-nec-nijmegen",
-        "published": "2026-12-29T15:20:53-05:00",
+        "title": "Sources: Kansas City trades championship run hero Haley Hopkins to Orlando",
+        "url": "https://www.espn.com/soccer/story/_/id/50915660/kansas-city-trades-championship-run-hero-haley-hopkins-orlando",
+        "published": "2026-12-29T22:44:05-05:00",
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-29T21:28:10.316454+00:00"
+    "fetched": "2026-12-30T07:52:27.571665+00:00"
   },
   "_news_rotation": {
     "world": [
-      "us defends attack on cuba after fierce criticism from china and russia at emergency un meeting",
       "cubans tell of anxiety and fears over what could follow us strikes",
-      "cuba backlash puts distance between us and european allies"
+      "cuba backlash puts distance between us and european allies",
+      "trump says us talking to cuba 'on daily basis' after strikes"
     ],
     "us": [
       "'stop being a bully': americans protest overnight against cuba strikes",
       "how canada is turning its cultural hits into a soft power play",
       "'huge disappointment' or 'very hopeful': how americans feel about cuba strikes",
-      "four dead after storms in us northeast as west coast braces for severe weather"
+      "four dead after storms in us northeast as west coast braces for severe weather",
+      "one dead and five injured after california sikh temple shooting"
     ],
     "chelsea": [
-      "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'",
       "xabi alonso: joão pedro is one of the best strikers in the world",
       "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
       "chelsea's joão pedro nets sublime hat trick on return to sink coventry",
       "coventry city 1-3 chelsea: joão pedro hat trick seals 3-1 blues win - as it happened",
-      "no beef with frank lampard over '05 ankle break in chelsea - liverpool clash - xabi alonso"
+      "no beef with frank lampard over '05 ankle break in chelsea - liverpool clash - xabi alonso",
+      "wesley fofana apologies to chelsea fans: 'i never tried to disrespect the club'"
     ],
     "football": [
-      "follow live: man city riding high in push to the top of premier league table",
-      "maresca drops man city goalkeeper donnarumma after series of errors",
       "pochettino hints balogun ban u-turn wasn't due to trump",
-      "seattle signs uswnt's cooper in record transfer between nwsl clubs"
+      "seattle signs uswnt's cooper in record transfer between nwsl clubs",
+      "manchester city need a january fix, but who would join them now?"
     ],
     "technology": [
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
-      "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
       "german voice actors who fear being dubbed out of existence by ai",
       "google says cutting-edge ai code stolen in christmas hack",
-      "china warns of global economic chaos over us chip law"
+      "china warns of global economic chaos over us chip law",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "singapore becomes first country to charge megaspeed in nvidia chip scandal"
     ],
     "business": [
       "'i'm not a size 10!' - your rights to return christmas presents",
       "trump says he will not sign bill that puts tight limits on ai chip exports",
-      "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "india's biggest corporate feuds that went public in 2026",
-      "discount retailer poundstretcher on brink of administration"
+      "discount retailer poundstretcher on brink of administration",
+      "google says cutting-edge ai code stolen in christmas hack",
+      "the end of the world? why some experts are worried - and others aren't"
     ]
   },
   "_match_news_rotation": [
@@ -1219,6 +1220,7 @@
     "xabi alonso: joão pedro is one of the best strikers in the world",
     "xabi alonso: wesley fofana 'needs to apologise' after boos at coventry",
     "chelsea's joão pedro nets sublime hat trick on return to sink coventry",
-    "coventry city 1-3 chelsea: joão pedro hat trick seals 3-1 blues win - as it happened"
+    "coventry city 1-3 chelsea: joão pedro hat trick seals 3-1 blues win - as it happened",
+    "no beef with frank lampard over '05 ankle break in chelsea - liverpool clash - xabi alonso"
   ]
 }
