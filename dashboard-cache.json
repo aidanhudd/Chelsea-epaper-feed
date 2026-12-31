@@ -978,7 +978,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T16:00:29.389649+00:00"
+    "fetched": "2026-12-31T16:30:27.162785+00:00"
   },
   "world": {
     "data": [
@@ -1019,10 +1019,28 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T16:00:29.389649+00:00"
+    "fetched": "2026-12-31T16:30:27.162785+00:00"
   },
   "us": {
     "data": [
+      {
+        "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+        "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T11:37:27+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T07:20:23+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T08:35:33+00:00",
+        "source": "BBC News"
+      },
       {
         "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
         "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
@@ -1036,31 +1054,13 @@
         "source": "BBC News"
       },
       {
-        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T16:12:12+00:00",
-        "source": "BBC News"
-      },
-      {
         "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
         "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-30T21:04:48+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "California's Rose Parade postponed for first time ever over relentless storm",
-        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T14:48:18+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T18:02:06+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T16:00:29.389649+00:00"
+    "fetched": "2026-12-31T16:30:27.162785+00:00"
   },
   "technology": {
     "data": [
@@ -1101,7 +1101,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T16:00:29.389649+00:00"
+    "fetched": "2026-12-31T16:30:27.162785+00:00"
   },
   "business": {
     "data": [
@@ -1142,7 +1142,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T16:00:29.389649+00:00"
+    "fetched": "2026-12-31T16:30:27.162785+00:00"
   },
   "football": {
     "data": [
@@ -1187,61 +1187,59 @@
   },
   "_news_rotation": {
     "world": [
-      "at least 31 dead and dozens missing after avalanche buries kashmir village",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "uk woman trafficked to epstein ranch, new mexico investigation alleges",
       "russia and ukraine swap hundreds more prisoners as new year ceasefire under way",
       "trump signs legislation to ban chinese cars from us market",
-      "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes"
+      "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes",
+      "at least 31 dead and dozens missing after avalanche buries kashmir village"
     ],
     "us": [
-      "california's rose parade postponed for first time ever over relentless storm",
       "judge rebuffs concerns about outside influence in lindsay clancy retrial",
-      "cuba 'will not kneel before the empire', president díaz-canel says",
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "watch: on the ground in cuba after us strikes",
-      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack"
+      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
+      "trump's latest plans to reshape washington face dramatic new year's eve vote"
     ],
     "chelsea": [
-      "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "chelsea thump ipswich, moisés caicedo scores twice",
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "espn scoutcenter: chelsea midfield targets for january transfer window",
-      "chelsea ban players and staff from fantasy premier league - sources"
+      "chelsea ban players and staff from fantasy premier league - sources",
+      "transfer rumors, news: several premier league clubs eye move for zaïre-emery"
     ],
     "football": [
-      "pochettino: man united still need signings despite easing relegation fears",
       "chiesa supplies 'energy' for liverpool's historic 5-goal comeback win at villa",
       "key transfer questions man united must answer this january",
       "fernandes: rashford 'always had joy, people misunderstand'",
       "arteta after lewis-skelly chants: we 'need to go for form' in arsenal squad",
-      "after a frustrating year, man united finally have reason for hope in 2027"
+      "after a frustrating year, man united finally have reason for hope in 2027",
+      "pochettino: man united still need signings despite easing relegation fears"
     ],
     "technology": [
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "trump signs legislation to ban chinese cars from us market",
-      "google says cutting-edge ai code stolen in christmas hack"
+      "google says cutting-edge ai code stolen in christmas hack",
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "bet365 boss gets £276m payout but profits fall",
-      "trump signs legislation to ban chinese cars from us market",
       "why has the us banned chinese cars?",
       "from gucci to lululemon: how a boss's blunder can hurt a business",
       "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
-      "household energy bills forecast to fall in spring - but by just 1%"
+      "household energy bills forecast to fall in spring - but by just 1%",
+      "bet365 boss gets £276m payout but profits fall",
+      "trump signs legislation to ban chinese cars from us market"
     ]
   },
   "_match_news_rotation": [
-    "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "chelsea thump ipswich, moisés caicedo scores twice",
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "chelsea ban players and staff from fantasy premier league - sources",
-    "espn scoutcenter: chelsea midfield targets for january transfer window"
+    "espn scoutcenter: chelsea midfield targets for january transfer window",
+    "transfer rumors, news: several premier league clubs eye move for zaïre-emery"
   ],
   "_match_stats_rendered_at": "2026-12-31T16:00:29.389649+00:00"
 }
