@@ -978,14 +978,14 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T17:30:23.265094+00:00"
+    "fetched": "2026-12-31T18:00:24.076315+00:00"
   },
   "world": {
     "data": [
       {
         "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T13:29:33+00:00",
+        "published": "2026-12-31T17:53:40+00:00",
         "source": "BBC News"
       },
       {
@@ -1019,7 +1019,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T17:30:23.265094+00:00"
+    "fetched": "2026-12-31T18:00:24.076315+00:00"
   },
   "us": {
     "data": [
@@ -1054,13 +1054,13 @@
         "source": "BBC News"
       },
       {
-        "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-        "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T21:04:48+00:00",
+        "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T17:09:13+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T17:30:23.265094+00:00"
+    "fetched": "2026-12-31T18:00:24.076315+00:00"
   },
   "technology": {
     "data": [
@@ -1101,7 +1101,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T17:30:23.265094+00:00"
+    "fetched": "2026-12-31T18:00:24.076315+00:00"
   },
   "business": {
     "data": [
@@ -1142,7 +1142,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T17:30:23.265094+00:00"
+    "fetched": "2026-12-31T18:00:24.076315+00:00"
   },
   "football": {
     "data": [
@@ -1187,61 +1187,61 @@
   },
   "_news_rotation": {
     "world": [
-      "russia and ukraine swap hundreds more prisoners as new year ceasefire under way",
       "trump signs legislation to ban chinese cars from us market",
       "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes",
       "at least 31 dead and dozens missing after avalanche buries kashmir village",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
-      "uk woman trafficked to epstein ranch, new mexico investigation alleges"
+      "uk woman trafficked to epstein ranch, new mexico investigation alleges",
+      "russia and ukraine swap hundreds more prisoners as new year ceasefire under way"
     ],
     "us": [
-      "judge rebuffs concerns about outside influence in lindsay clancy retrial",
       "watch: on the ground in cuba after us strikes",
       "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
       "trump's latest plans to reshape washington face dramatic new year's eve vote",
       "trump signs legislation to ban chinese cars from us market",
-      "cubans tell bbc in havana they want lives to improve but question whether us strikes will help"
+      "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
+      "actor sues over grand theft auto 6 character's resemblance to him"
     ],
     "chelsea": [
-      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "espn scoutcenter: chelsea midfield targets for january transfer window",
       "chelsea ban players and staff from fantasy premier league - sources",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-      "chelsea thump ipswich, moisés caicedo scores twice"
+      "chelsea thump ipswich, moisés caicedo scores twice",
+      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
     ],
     "football": [
-      "fernandes: rashford 'always had joy, people misunderstand'",
       "arteta after lewis-skelly chants: we 'need to go for form' in arsenal squad",
       "after a frustrating year, man united finally have reason for hope in 2027",
       "pochettino: man united still need signings despite easing relegation fears",
       "chiesa supplies 'energy' for liverpool's historic 5-goal comeback win at villa",
-      "key transfer questions man united must answer this january"
+      "key transfer questions man united must answer this january",
+      "fernandes: rashford 'always had joy, people misunderstand'"
     ],
     "technology": [
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "trump signs legislation to ban chinese cars from us market",
-      "google says cutting-edge ai code stolen in christmas hack"
+      "google says cutting-edge ai code stolen in christmas hack",
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "bet365 boss gets £276m payout but profits fall",
-      "trump signs legislation to ban chinese cars from us market",
       "why has the us banned chinese cars?",
       "from gucci to lululemon: how a boss's blunder can hurt a business",
       "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
-      "household energy bills forecast to fall in spring - but by just 1%"
+      "household energy bills forecast to fall in spring - but by just 1%",
+      "bet365 boss gets £276m payout but profits fall",
+      "trump signs legislation to ban chinese cars from us market"
     ]
   },
   "_match_news_rotation": [
-    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "chelsea ban players and staff from fantasy premier league - sources",
     "espn scoutcenter: chelsea midfield targets for january transfer window",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-    "chelsea thump ipswich, moisés caicedo scores twice"
+    "chelsea thump ipswich, moisés caicedo scores twice",
+    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
   ],
   "_match_stats_rendered_at": "2026-12-31T16:00:29.389649+00:00"
 }
