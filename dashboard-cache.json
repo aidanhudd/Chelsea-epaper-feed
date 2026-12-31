@@ -978,7 +978,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T03:30:35.336530+00:00"
+    "fetched": "2026-12-31T04:00:27.080264+00:00"
   },
   "world": {
     "data": [
@@ -1019,7 +1019,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T03:30:35.336530+00:00"
+    "fetched": "2026-12-31T04:00:27.080264+00:00"
   },
   "us": {
     "data": [
@@ -1060,7 +1060,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T03:30:35.336530+00:00"
+    "fetched": "2026-12-31T04:00:27.080264+00:00"
   },
   "technology": {
     "data": [
@@ -1101,7 +1101,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T03:30:35.336530+00:00"
+    "fetched": "2026-12-31T04:00:27.080264+00:00"
   },
   "business": {
     "data": [
@@ -1142,7 +1142,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T03:30:35.336530+00:00"
+    "fetched": "2026-12-31T04:00:27.080264+00:00"
   },
   "football": {
     "data": [
@@ -1187,61 +1187,61 @@
   },
   "_news_rotation": {
     "world": [
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
       "cuba 'will not kneel before the empire', president díaz-canel says",
       "australian supermarket giant woolworths says cyber-attack cost it $647m",
       "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
-      "second 48-hour ceasefire between ukraine and russia takes effect"
+      "second 48-hour ceasefire between ukraine and russia takes effect",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement"
     ],
     "us": [
-      "watch: on the ground in cuba after us strikes",
       "california's rose parade postponed for first time ever over relentless storm",
       "judge rebuffs concerns about outside influence in lindsay clancy retrial",
       "cuba 'will not kneel before the empire', president díaz-canel says",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack"
+      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
+      "watch: on the ground in cuba after us strikes"
     ],
     "chelsea": [
-      "chelsea ban players and staff from fantasy premier league - sources",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "chelsea thump ipswich, moisés caicedo scores twice",
       "espn scoutcenter: chelsea midfield targets for january transfer window",
-      "january transfer window preview: what do europe's big clubs need?"
+      "january transfer window preview: what do europe's big clubs need?",
+      "chelsea ban players and staff from fantasy premier league - sources"
     ],
     "football": [
-      "pochettino: man united still need signings despite easing relegation fears",
       "chiesa supplies 'energy' for liverpool's historic 5-goal comeback win at villa",
       "arsenal extend lead, raya's brilliant throw helps to beat fulham",
       "santos gk diógenes dies after boating accident that killed 3 others",
       "inter miami lands elías baez in $1.5m deal; atlanta united gets yannick bright",
-      "after a frustrating year, man united finally have reason for hope in 2027"
+      "after a frustrating year, man united finally have reason for hope in 2027",
+      "pochettino: man united still need signings despite easing relegation fears"
     ],
     "technology": [
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "australian supermarket giant woolworths says cyber-attack cost it $647m",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "google says cutting-edge ai code stolen in christmas hack"
+      "google says cutting-edge ai code stolen in christmas hack",
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "google says cutting-edge ai code stolen in christmas hack",
-      "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "australian supermarket giant woolworths says cyber-attack cost it $647m",
-      "the end of the world? why some experts are worried - and others aren't"
+      "the end of the world? why some experts are worried - and others aren't",
+      "google says cutting-edge ai code stolen in christmas hack",
+      "rising costs and fears of blackouts: inside the battle to keep britain's lights on"
     ]
   },
   "_match_news_rotation": [
-    "espn scoutcenter: chelsea midfield targets for january transfer window",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "chelsea thump ipswich, moisés caicedo scores twice",
     "january transfer window preview: what do europe's big clubs need?",
-    "chelsea ban players and staff from fantasy premier league - sources"
+    "chelsea ban players and staff from fantasy premier league - sources",
+    "espn scoutcenter: chelsea midfield targets for january transfer window"
   ],
   "_match_stats_rendered_at": "2026-12-31T02:30:27.461244+00:00"
 }
