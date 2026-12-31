@@ -978,7 +978,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T21:00:29.784416+00:00"
+    "fetched": "2026-12-31T21:30:21.278289+00:00"
   },
   "world": {
     "data": [
@@ -1001,9 +1001,9 @@
         "source": "BBC News"
       },
       {
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T08:35:33+00:00",
+        "title": "'The toughest year for Cubans' - BBC reports from Havana",
+        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T21:09:02+00:00",
         "source": "BBC News"
       },
       {
@@ -1019,14 +1019,14 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T21:00:29.784416+00:00"
+    "fetched": "2026-12-31T21:30:21.278289+00:00"
   },
   "us": {
     "data": [
       {
         "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
         "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T17:09:55+00:00",
+        "published": "2026-12-31T21:13:59+00:00",
         "source": "BBC News"
       },
       {
@@ -1038,7 +1038,7 @@
       {
         "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
         "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T08:35:33+00:00",
+        "published": "2026-12-31T21:12:28+00:00",
         "source": "BBC News"
       },
       {
@@ -1060,7 +1060,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T21:00:29.784416+00:00"
+    "fetched": "2026-12-31T21:30:21.278289+00:00"
   },
   "technology": {
     "data": [
@@ -1101,7 +1101,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T21:00:29.784416+00:00"
+    "fetched": "2026-12-31T21:30:21.278289+00:00"
   },
   "business": {
     "data": [
@@ -1142,7 +1142,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T21:00:29.784416+00:00"
+    "fetched": "2026-12-31T21:30:21.278289+00:00"
   },
   "football": {
     "data": [
@@ -1192,55 +1192,56 @@
       "trump signs legislation to ban chinese cars from us market",
       "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes",
       "at least 31 dead and dozens missing after avalanche buries kashmir village",
-      "cubans tell bbc in havana they want lives to improve but question whether us strikes will help"
+      "'the toughest year for cubans' - bbc reports from havana"
     ],
     "us": [
-      "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "watch: on the ground in cuba after us strikes",
       "trump's latest plans to reshape washington face dramatic new year's eve vote",
       "trump signs legislation to ban chinese cars from us market",
       "watch: rose parade volunteers react to historic postponement due to weather",
-      "why has the us banned chinese cars?"
+      "why has the us banned chinese cars?",
+      "cubans tell bbc in havana they want lives to improve but question whether us strikes will help"
     ],
     "chelsea": [
-      "espn scoutcenter: chelsea midfield targets for january transfer window",
       "chelsea ban players and staff from fantasy premier league - sources",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "chelsea thump ipswich, moisés caicedo scores twice",
-      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
+      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
+      "espn scoutcenter: chelsea midfield targets for january transfer window"
     ],
     "football": [
       "pochettino: man united still need signings despite easing relegation fears",
       "real madrid and man united agree deal for jj gabriel",
       "4 innovations to alter soccer's future: set piece focus, a movement equation, turning stats",
       "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
-      "madrid say endrick set for surgery after breaking foot in training"
+      "madrid say endrick set for surgery after breaking foot in training",
+      "united wrongly given penalty at arsenal after 'exaggerated fall,' panel rules"
     ],
     "technology": [
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "trump signs legislation to ban chinese cars from us market",
       "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement",
+      "woolworths says cyber-attack cost the australian supermarket giant $647m"
     ],
     "business": [
-      "why has the us banned chinese cars?",
-      "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
       "household energy bills forecast to fall in spring - but by just 1%",
       "bet365 boss gets £276m payout but profits fall",
       "trump signs legislation to ban chinese cars from us market",
-      "from gucci to lululemon: how a boss's blunder can hurt a business"
+      "from gucci to lululemon: how a boss's blunder can hurt a business",
+      "why has the us banned chinese cars?",
+      "rising costs and fears of blackouts: inside the battle to keep britain's lights on"
     ]
   },
   "_match_news_rotation": [
-    "chelsea ban players and staff from fantasy premier league - sources",
     "espn scoutcenter: chelsea midfield targets for january transfer window",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "chelsea thump ipswich, moisés caicedo scores twice",
-    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
+    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
+    "chelsea ban players and staff from fantasy premier league - sources"
   ],
   "_match_stats_rendered_at": "2026-12-31T20:30:27.751165+00:00"
 }
