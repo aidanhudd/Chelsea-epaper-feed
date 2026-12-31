@@ -930,9 +930,15 @@
   "chelsea": {
     "data": [
       {
-        "title": "Premier League live updates: Man United lead Sunderland, Arsenal visit Fulham",
-        "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
-        "published": "2026-12-30T19:38:13Z",
+        "title": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
+        "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+        "published": "2026-12-30T23:03:23Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Chelsea thump Ipswich, Moisés Caicedo scores twice",
+        "url": "",
+        "published": "2026-12-30T22:25:22Z",
         "source": "ESPN"
       },
       {
@@ -966,7 +972,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T01:00:33.238383+00:00"
+    "fetched": "2026-12-31T01:30:40.566806+00:00"
   },
   "world": {
     "data": [
@@ -1003,11 +1009,11 @@
       {
         "title": "Bishop says more than 30 Christians beheaded in Mozambique",
         "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T15:35:16+00:00",
+        "published": "2026-12-31T01:16:09+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T01:00:33.238383+00:00"
+    "fetched": "2026-12-31T01:30:40.566806+00:00"
   },
   "us": {
     "data": [
@@ -1036,9 +1042,9 @@
         "source": "BBC News"
       },
       {
-        "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
         "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T00:51:48+00:00",
+        "published": "2026-12-31T01:09:09+00:00",
         "source": "BBC News"
       },
       {
@@ -1048,7 +1054,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T01:00:33.238383+00:00"
+    "fetched": "2026-12-31T01:30:40.566806+00:00"
   },
   "technology": {
     "data": [
@@ -1089,7 +1095,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T01:00:33.238383+00:00"
+    "fetched": "2026-12-31T01:30:40.566806+00:00"
   },
   "business": {
     "data": [
@@ -1097,6 +1103,12 @@
         "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
         "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-30T16:27:31+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+        "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T00:07:05+00:00",
         "source": "BBC News"
       },
       {
@@ -1122,65 +1134,59 @@
         "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-29T16:18:28+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "India's biggest corporate feuds that went public in 2026",
-        "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-30T01:40:10+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T01:00:33.238383+00:00"
+    "fetched": "2026-12-31T01:30:40.566806+00:00"
   },
   "football": {
     "data": [
       {
         "title": "After a frustrating year, Man United finally have reason for hope in 2027",
         "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
-        "published": "2026-12-30T18:22:55-05:00",
-        "source": "ESPN"
-      },
-      {
-        "title": "Man United's January transfers: What do they need, and which players will leave?",
-        "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
-        "published": "2026-12-30T18:22:55-05:00",
+        "published": "2026-12-30T18:52:30-05:00",
         "source": "ESPN"
       },
       {
         "title": "Pochettino: Man United still need signings despite easing relegation fears",
         "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-        "published": "2026-12-30T18:24:37-05:00",
+        "published": "2026-12-30T19:09:14-05:00",
         "source": "ESPN"
       },
       {
-        "title": "Liverpool score 5 in historic comeback win at 10-man Aston Villa",
-        "url": "https://www.espn.com/soccer/report/_/gameId/401879194",
-        "published": "2026-12-30T18:24:37-05:00",
+        "title": "Chiesa supplies 'energy' for Liverpool's historic 5-goal comeback win at Villa",
+        "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
+        "published": "2026-12-30T19:09:14-05:00",
         "source": "ESPN"
       },
       {
         "title": "Arsenal extend lead, Raya's brilliant throw helps to beat Fulham",
         "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-        "published": "2026-12-30T18:24:37-05:00",
+        "published": "2026-12-30T19:09:14-05:00",
         "source": "ESPN"
       },
       {
         "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
         "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others",
-        "published": "2026-12-30T18:24:37-05:00",
+        "published": "2026-12-30T19:09:14-05:00",
+        "source": "ESPN"
+      },
+      {
+        "title": "Inter Miami lands Elías Baez in $1.5M deal; Atlanta United gets Yannick Bright",
+        "url": "https://www.espn.com/soccer/story/_/id/50921208/inter-miami-signs-argentine-elias-baez-atlanta-united",
+        "published": "2026-12-30T19:09:14-05:00",
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-30T23:30:34.687568+00:00"
+    "fetched": "2026-12-31T01:30:40.566806+00:00"
   },
   "_news_rotation": {
     "world": [
-      "cuba 'will not kneel before the empire', president díaz-canel says",
       "bishop says more than 30 christians beheaded in mozambique",
       "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
       "second 48-hour ceasefire between ukraine and russia takes effect",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "boss of gucci owner apologises after saying they 'milk' big spenders like cows"
+      "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
+      "cuba 'will not kneel before the empire', president díaz-canel says"
     ],
     "us": [
       "judge rebuffs concerns about outside influence in lindsay clancy retrial",
@@ -1188,42 +1194,41 @@
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
       "watch: on the ground in cuba after us strikes",
-      "organisers halt rose parade as california pummelled by relentless storm"
+      "california's rose parade postponed for first time ever over relentless storm"
     ],
     "chelsea": [
       "espn scoutcenter: chelsea midfield targets for january transfer window",
       "january transfer window preview: what do europe's big clubs need?",
       "chelsea ban players and staff from fantasy premier league - sources",
-      "premier league live updates: man united lead sunderland, arsenal visit fulham"
+      "transfer rumors, news: several premier league clubs eye move for zaïre-emery"
     ],
     "football": [
       "after a frustrating year, man united finally have reason for hope in 2027",
-      "man united's january transfers: what do they need, and which players will leave?",
       "pochettino: man united still need signings despite easing relegation fears",
-      "liverpool score 5 in historic comeback win at 10-man aston villa"
+      "chiesa supplies 'energy' for liverpool's historic 5-goal comeback win at villa"
     ],
     "technology": [
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "singapore becomes first country to charge megaspeed in nvidia chip scandal",
       "indian courts have more than 50 million pending cases - can ai help?",
       "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement",
+      "singapore becomes first country to charge megaspeed in nvidia chip scandal"
     ],
     "business": [
-      "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "india's biggest corporate feuds that went public in 2026",
       "discount retailer poundstretcher on brink of administration",
       "google says cutting-edge ai code stolen in christmas hack",
-      "the end of the world? why some experts are worried - and others aren't"
+      "the end of the world? why some experts are worried - and others aren't",
+      "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
+      "boss of gucci owner apologises after saying they 'milk' big spenders like cows"
     ]
   },
   "_match_news_rotation": [
     "january transfer window preview: what do europe's big clubs need?",
     "chelsea ban players and staff from fantasy premier league - sources",
     "espn scoutcenter: chelsea midfield targets for january transfer window",
-    "premier league live updates: man united lead sunderland, arsenal visit fulham"
+    "transfer rumors, news: several premier league clubs eye move for zaïre-emery"
   ],
   "_match_stats_rendered_at": "2026-12-31T00:30:26.221593+00:00"
 }
