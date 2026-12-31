@@ -930,6 +930,12 @@
   "chelsea": {
     "data": [
       {
+        "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
+        "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
+        "published": "2026-12-31T11:38:30Z",
+        "source": "ESPN"
+      },
+      {
         "title": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
         "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
         "published": "2026-12-31T00:27:20Z",
@@ -970,15 +976,9 @@
         "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
         "published": "2026-12-29T20:45:07Z",
         "source": "ESPN"
-      },
-      {
-        "title": "Xabi Alonso: João Pedro is one of the best strikers in the world",
-        "url": "https://www.espn.com/soccer/story/_/id/50899426/chelsea-joao-pedro-xabi-alonso-premier-league",
-        "published": "2026-12-28T10:58:20Z",
-        "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T11:30:30.235225+00:00"
+    "fetched": "2026-12-31T12:00:42.854570+00:00"
   },
   "world": {
     "data": [
@@ -1019,7 +1019,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T11:30:30.235225+00:00"
+    "fetched": "2026-12-31T12:00:42.854570+00:00"
   },
   "us": {
     "data": [
@@ -1060,7 +1060,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T11:30:30.235225+00:00"
+    "fetched": "2026-12-31T12:00:42.854570+00:00"
   },
   "technology": {
     "data": [
@@ -1101,7 +1101,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T11:30:30.235225+00:00"
+    "fetched": "2026-12-31T12:00:42.854570+00:00"
   },
   "business": {
     "data": [
@@ -1142,7 +1142,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T11:30:30.235225+00:00"
+    "fetched": "2026-12-31T12:00:42.854570+00:00"
   },
   "football": {
     "data": [
@@ -1183,7 +1183,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T11:30:30.235225+00:00"
+    "fetched": "2026-12-31T12:00:42.854570+00:00"
   },
   "_news_rotation": {
     "world": [
@@ -1191,54 +1191,56 @@
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "uk woman trafficked to epstein ranch, new mexico investigation alleges",
       "at least 28 dead and dozens missing after avalanche buries kashmir village",
-      "russia and ukraine swap hundreds more prisoners as new year ceasefire appears to hold"
+      "russia and ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "tour bus crashes in turkey, killing 23 and injuring 25"
     ],
     "us": [
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "watch: on the ground in cuba after us strikes",
       "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
       "california's rose parade postponed for first time ever over relentless storm",
       "judge rebuffs concerns about outside influence in lindsay clancy retrial",
-      "cuba 'will not kneel before the empire', president díaz-canel says"
+      "cuba 'will not kneel before the empire', president díaz-canel says",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement"
     ],
     "chelsea": [
       "espn scoutcenter: chelsea midfield targets for january transfer window",
-      "january transfer window preview: what do europe's big clubs need?",
       "chelsea ban players and staff from fantasy premier league - sources",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-      "chelsea thump ipswich, moisés caicedo scores twice"
+      "chelsea thump ipswich, moisés caicedo scores twice",
+      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
     ],
     "football": [
       "after a frustrating year, man united finally have reason for hope in 2027",
       "pochettino: man united still need signings despite easing relegation fears",
       "chiesa supplies 'energy' for liverpool's historic 5-goal comeback win at villa",
-      "key transfer questions man united must answer this january"
+      "key transfer questions man united must answer this january",
+      "fernandes: rashford 'always had joy, people misunderstand'"
     ],
     "technology": [
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "trump signs legislation to ban chinese cars from us market",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "woolworths says cyber-attack cost the australian supermarket giant $647m",
-      "google says cutting-edge ai code stolen in christmas hack"
+      "google says cutting-edge ai code stolen in christmas hack",
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "trump signs legislation to ban chinese cars from us market",
-      "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
       "boss of gucci owner apologises after saying they 'milk' big spenders like cows",
       "household energy bills forecast to fall in spring - but by just 1%",
-      "bet365 boss gets £276m payout but profits fall"
+      "bet365 boss gets £276m payout but profits fall",
+      "trump signs legislation to ban chinese cars from us market",
+      "woolworths says cyber-attack cost the australian supermarket giant $647m"
     ]
   },
   "_match_news_rotation": [
-    "january transfer window preview: what do europe's big clubs need?",
     "chelsea ban players and staff from fantasy premier league - sources",
     "espn scoutcenter: chelsea midfield targets for january transfer window",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-    "chelsea thump ipswich, moisés caicedo scores twice"
+    "chelsea thump ipswich, moisés caicedo scores twice",
+    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
   ],
   "_match_stats_rendered_at": "2026-12-31T11:30:30.235225+00:00"
 }
