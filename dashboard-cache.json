@@ -222,7 +222,7 @@
         "losses": 11
       }
     ],
-    "fetched": "2026-12-31T13:30:32.358881+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "results": {
     "data": [
@@ -577,7 +577,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-31T13:30:32.358881+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-31T13:30:32.358881+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-31T13:30:32.358881+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "roster": {
     "data": {
@@ -925,7 +925,7 @@
       "376481": "Estêvão",
       "401213": "Chizaram Ezenwata"
     },
-    "fetched": "2026-12-31T13:30:32.358881+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "chelsea": {
     "data": [
@@ -978,7 +978,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T15:30:31.357697+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "world": {
     "data": [
@@ -1019,7 +1019,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T15:30:31.357697+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "us": {
     "data": [
@@ -1060,7 +1060,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T15:30:31.357697+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "technology": {
     "data": [
@@ -1101,7 +1101,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T15:30:31.357697+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "business": {
     "data": [
@@ -1142,7 +1142,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T15:30:31.357697+00:00"
+    "fetched": "2026-12-31T16:00:29.389649+00:00"
   },
   "football": {
     "data": [
@@ -1187,61 +1187,61 @@
   },
   "_news_rotation": {
     "world": [
-      "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes",
       "at least 31 dead and dozens missing after avalanche buries kashmir village",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "uk woman trafficked to epstein ranch, new mexico investigation alleges",
       "russia and ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "trump signs legislation to ban chinese cars from us market"
+      "trump signs legislation to ban chinese cars from us market",
+      "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes"
     ],
     "us": [
-      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack",
       "california's rose parade postponed for first time ever over relentless storm",
       "judge rebuffs concerns about outside influence in lindsay clancy retrial",
       "cuba 'will not kneel before the empire', president díaz-canel says",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "watch: on the ground in cuba after us strikes"
+      "watch: on the ground in cuba after us strikes",
+      "analysis: vance and rubio navigate 2028 election tightrope after cuba attack"
     ],
     "chelsea": [
-      "chelsea ban players and staff from fantasy premier league - sources",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "chelsea thump ipswich, moisés caicedo scores twice",
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
-      "espn scoutcenter: chelsea midfield targets for january transfer window"
+      "espn scoutcenter: chelsea midfield targets for january transfer window",
+      "chelsea ban players and staff from fantasy premier league - sources"
     ],
     "football": [
-      "after a frustrating year, man united finally have reason for hope in 2027",
       "pochettino: man united still need signings despite easing relegation fears",
       "chiesa supplies 'energy' for liverpool's historic 5-goal comeback win at villa",
       "key transfer questions man united must answer this january",
       "fernandes: rashford 'always had joy, people misunderstand'",
-      "arteta after lewis-skelly chants: we 'need to go for form' in arsenal squad"
+      "arteta after lewis-skelly chants: we 'need to go for form' in arsenal squad",
+      "after a frustrating year, man united finally have reason for hope in 2027"
     ],
     "technology": [
-      "trump signs legislation to ban chinese cars from us market",
-      "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "woolworths says cyber-attack cost the australian supermarket giant $647m"
+      "woolworths says cyber-attack cost the australian supermarket giant $647m",
+      "trump signs legislation to ban chinese cars from us market",
+      "google says cutting-edge ai code stolen in christmas hack"
     ],
     "business": [
-      "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
-      "household energy bills forecast to fall in spring - but by just 1%",
       "bet365 boss gets £276m payout but profits fall",
       "trump signs legislation to ban chinese cars from us market",
       "why has the us banned chinese cars?",
-      "from gucci to lululemon: how a boss's blunder can hurt a business"
+      "from gucci to lululemon: how a boss's blunder can hurt a business",
+      "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
+      "household energy bills forecast to fall in spring - but by just 1%"
     ]
   },
   "_match_news_rotation": [
-    "espn scoutcenter: chelsea midfield targets for january transfer window",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "chelsea thump ipswich, moisés caicedo scores twice",
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
-    "chelsea ban players and staff from fantasy premier league - sources"
+    "chelsea ban players and staff from fantasy premier league - sources",
+    "espn scoutcenter: chelsea midfield targets for january transfer window"
   ],
-  "_match_stats_rendered_at": "2026-12-31T13:30:32.358881+00:00"
+  "_match_stats_rendered_at": "2026-12-31T16:00:29.389649+00:00"
 }
