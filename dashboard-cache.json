@@ -979,7 +979,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T08:30:21.036267+00:00"
+    "fetched": "2027-01-01T09:00:22.550323+00:00"
   },
   "world": {
     "data": [
@@ -987,6 +987,12 @@
         "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
         "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
         "published": "2027-01-01T07:50:49+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T06:13:43+00:00",
         "source": "BBC News"
       },
       {
@@ -1002,12 +1008,6 @@
         "source": "BBC News"
       },
       {
-        "title": "Trump says US working to get stranded Americans out of Cuba",
-        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T07:43:07+00:00",
-        "source": "BBC News"
-      },
-      {
         "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
         "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
         "published": "2027-01-01T02:52:11+00:00",
@@ -1020,7 +1020,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T08:30:21.036267+00:00"
+    "fetched": "2027-01-01T09:00:22.550323+00:00"
   },
   "us": {
     "data": [
@@ -1061,7 +1061,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T08:30:21.036267+00:00"
+    "fetched": "2027-01-01T09:00:22.550323+00:00"
   },
   "technology": {
     "data": [
@@ -1102,10 +1102,16 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T08:30:21.036267+00:00"
+    "fetched": "2027-01-01T09:00:22.550323+00:00"
   },
   "business": {
     "data": [
+      {
+        "title": "Energy bills rise for millions as new price cap kicks in",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T00:03:35+00:00",
+        "source": "BBC News"
+      },
       {
         "title": "Trump raises US auto tariffs on Canada in trade war escalation",
         "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -1125,12 +1131,6 @@
         "source": "BBC News"
       },
       {
-        "title": "Household energy bills forecast to fall in spring - but by just 1%",
-        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T09:21:59+00:00",
-        "source": "BBC News"
-      },
-      {
         "title": "Trump signs legislation to ban Chinese cars from US market",
         "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-31T07:20:23+00:00",
@@ -1143,7 +1143,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T08:30:21.036267+00:00"
+    "fetched": "2027-01-01T09:00:22.550323+00:00"
   },
   "football": {
     "data": [
@@ -1189,60 +1189,60 @@
   "_news_rotation": {
     "world": [
       "tornado hits la as powerful storm upends california new year celebrations",
-      "trump says us working to get stranded americans out of cuba",
       "trump raises us auto tariffs on canada in trade war escalation",
       "'the toughest year for cubans' - bbc reports from havana",
       "more than 30 dead and dozens missing in kashmir avalanche that buried village",
-      "actor kiefer sutherland facing charges in alleged assault on uber driver"
+      "actor kiefer sutherland facing charges in alleged assault on uber driver",
+      "'nothing imminent' planned against iran, trump says after reports he was weighing strikes"
     ],
     "us": [
-      "watch: rose parade volunteers react to historic postponement due to weather",
       "why has the us banned chinese cars?",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "trump says us working to get stranded americans out of cuba",
       "board approves trump's plan to remake dc park into pro-level golf course",
-      "trump signs legislation to ban chinese cars from us market"
+      "trump signs legislation to ban chinese cars from us market",
+      "watch: rose parade volunteers react to historic postponement due to weather"
     ],
     "chelsea": [
-      "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "chelsea thump ipswich, moisés caicedo scores twice",
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "chelsea ban players and staff from fantasy premier league - sources",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
-      "transfer rumors, news: chelsea eye move for oxford united's mo missanga"
+      "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
+      "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea"
     ],
     "football": [
-      "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
       "usmnt's 2026 in review: a world cup at home, pochettino departs, new wave arrives",
       "united wrongly given penalty at arsenal after 'exaggerated fall,' panel rules",
       "madrid say endrick set for surgery after breaking foot in training",
       "pochettino: man united still need signings despite easing relegation fears",
-      "real madrid and man united agree deal for jj gabriel"
+      "real madrid and man united agree deal for jj gabriel",
+      "haaland: i gave beckham a man city shirt, 'he wasn't too happy'"
     ],
     "technology": [
-      "trump signs legislation to ban chinese cars from us market",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "google says cutting-edge ai code stolen in christmas hack",
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio"
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "trump signs legislation to ban chinese cars from us market",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "from gucci to lululemon: how a boss's blunder can hurt a business",
       "why has the us banned chinese cars?",
       "trump raises us auto tariffs on canada in trade war escalation",
       "trump signs legislation to ban chinese cars from us market",
-      "household energy bills forecast to fall in spring - but by just 1%",
-      "bet365 boss gets £276m payout but profits fall"
+      "bet365 boss gets £276m payout but profits fall",
+      "energy bills rise for millions as new price cap kicks in",
+      "from gucci to lululemon: how a boss's blunder can hurt a business"
     ]
   },
   "_match_news_rotation": [
-    "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "chelsea thump ipswich, moisés caicedo scores twice",
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "chelsea ban players and staff from fantasy premier league - sources",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
-    "transfer rumors, news: chelsea eye move for oxford united's mo missanga"
+    "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
+    "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea"
   ],
   "_match_stats_rendered_at": "2027-01-01T08:00:38.487038+00:00"
 }
