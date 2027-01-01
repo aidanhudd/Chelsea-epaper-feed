@@ -930,12 +930,6 @@
   "chelsea": {
     "data": [
       {
-        "title": "Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
-        "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-        "published": "2026-12-31T23:32:17Z",
-        "source": "ESPN"
-      },
-      {
         "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
         "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
         "published": "2026-12-31T11:38:30Z",
@@ -976,12 +970,24 @@
         "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
         "published": "2026-12-30T10:57:55Z",
         "source": "ESPN"
+      },
+      {
+        "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
+        "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
+        "published": "2026-12-29T20:45:07Z",
+        "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T01:30:24.232351+00:00"
+    "fetched": "2027-01-01T02:00:36.775506+00:00"
   },
   "world": {
     "data": [
+      {
+        "title": "At least 60 dead after avalanche buries Kashmir village",
+        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T01:43:18+00:00",
+        "source": "BBC News"
+      },
       {
         "title": "Trump raises US auto tariffs on Canada in trade war escalation",
         "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -1007,19 +1013,13 @@
         "source": "BBC News"
       },
       {
-        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T17:53:40+00:00",
-        "source": "BBC News"
-      },
-      {
         "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
         "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-31T20:15:31+00:00",
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T01:30:24.232351+00:00"
+    "fetched": "2027-01-01T02:00:36.775506+00:00"
   },
   "us": {
     "data": [
@@ -1036,9 +1036,9 @@
         "source": "BBC News"
       },
       {
-        "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+        "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
         "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T21:13:59+00:00",
+        "published": "2027-01-01T01:46:16+00:00",
         "source": "BBC News"
       },
       {
@@ -1060,7 +1060,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T01:30:24.232351+00:00"
+    "fetched": "2027-01-01T02:00:36.775506+00:00"
   },
   "technology": {
     "data": [
@@ -1101,7 +1101,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T01:30:24.232351+00:00"
+    "fetched": "2027-01-01T02:00:36.775506+00:00"
   },
   "business": {
     "data": [
@@ -1142,7 +1142,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T01:30:24.232351+00:00"
+    "fetched": "2027-01-01T02:00:36.775506+00:00"
   },
   "football": {
     "data": [
@@ -1183,16 +1183,16 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T01:00:41.293416+00:00"
+    "fetched": "2027-01-01T02:00:36.775506+00:00"
   },
   "_news_rotation": {
     "world": [
       "russia and ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "trump says us working to get stranded americans out of cuba",
       "trump raises us auto tariffs on canada in trade war escalation",
-      "at least 31 dead and dozens missing after avalanche buries kashmir village",
       "'the toughest year for cubans' - bbc reports from havana",
-      "actor kiefer sutherland facing charges in alleged assault on uber driver"
+      "actor kiefer sutherland facing charges in alleged assault on uber driver",
+      "at least 60 dead after avalanche buries kashmir village"
     ],
     "us": [
       "trump signs legislation to ban chinese cars from us market",
@@ -1200,48 +1200,48 @@
       "why has the us banned chinese cars?",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "trump says us working to get stranded americans out of cuba",
-      "trump's latest plans to reshape washington face dramatic new year's eve vote"
+      "board approves trump's plan to remake dc park into pro-level golf course"
     ],
     "chelsea": [
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "chelsea thump ipswich, moisés caicedo scores twice",
-      "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "chelsea ban players and staff from fantasy premier league - sources",
-      "transfer rumors, news: several premier league clubs eye move for zaïre-emery"
+      "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
+      "espn scoutcenter: chelsea midfield targets for january transfer window"
     ],
     "football": [
-      "pochettino: man united still need signings despite easing relegation fears",
       "real madrid and man united agree deal for jj gabriel",
       "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
       "madrid say endrick set for surgery after breaking foot in training",
       "espn's premier league midseason awards: best players, worst signings, more",
-      "var review: why was newcastle's burn sent off with two balls on the pitch?"
+      "var review: why was newcastle's burn sent off with two balls on the pitch?",
+      "pochettino: man united still need signings despite easing relegation fears"
     ],
     "technology": [
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "trump signs legislation to ban chinese cars from us market",
       "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement",
+      "woolworths says cyber-attack cost the australian supermarket giant $647m"
     ],
     "business": [
-      "why has the us banned chinese cars?",
-      "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
       "household energy bills forecast to fall in spring - but by just 1%",
       "bet365 boss gets £276m payout but profits fall",
       "trump signs legislation to ban chinese cars from us market",
-      "from gucci to lululemon: how a boss's blunder can hurt a business"
+      "from gucci to lululemon: how a boss's blunder can hurt a business",
+      "why has the us banned chinese cars?",
+      "rising costs and fears of blackouts: inside the battle to keep britain's lights on"
     ]
   },
   "_match_news_rotation": [
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "chelsea thump ipswich, moisés caicedo scores twice",
-    "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "chelsea ban players and staff from fantasy premier league - sources",
-    "transfer rumors, news: several premier league clubs eye move for zaïre-emery"
+    "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
+    "espn scoutcenter: chelsea midfield targets for january transfer window"
   ],
   "_match_stats_rendered_at": "2027-01-01T01:00:41.293416+00:00"
 }
