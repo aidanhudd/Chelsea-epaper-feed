@@ -979,7 +979,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T17:30:29.126282+00:00"
+    "fetched": "2027-01-01T18:00:24.991482+00:00"
   },
   "world": {
     "data": [
@@ -992,7 +992,7 @@
       {
         "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
         "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T13:10:09+00:00",
+        "published": "2027-01-01T17:37:50+00:00",
         "source": "BBC News"
       },
       {
@@ -1020,7 +1020,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T17:30:29.126282+00:00"
+    "fetched": "2027-01-01T18:00:24.991482+00:00"
   },
   "us": {
     "data": [
@@ -1061,7 +1061,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T17:30:29.126282+00:00"
+    "fetched": "2027-01-01T18:00:24.991482+00:00"
   },
   "technology": {
     "data": [
@@ -1102,7 +1102,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T17:30:29.126282+00:00"
+    "fetched": "2027-01-01T18:00:24.991482+00:00"
   },
   "business": {
     "data": [
@@ -1143,7 +1143,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T17:30:29.126282+00:00"
+    "fetched": "2027-01-01T18:00:24.991482+00:00"
   },
   "football": {
     "data": [
@@ -1188,61 +1188,61 @@
   },
   "_news_rotation": {
     "world": [
-      "'nothing imminent' planned against iran, trump says after reports he was weighing strikes",
       "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country",
       "in pictures: world rings in new year with spectacular celebrations",
       "israeli attacks kill 18 palestinians in gaza, medics and witnesses say",
       "kashmir villagers tell bbc they dug for avalanche survivors for days",
-      "'every step we take is a victory': one year on from deadly swiss ski resort fire"
+      "'every step we take is a victory': one year on from deadly swiss ski resort fire",
+      "'nothing imminent' planned against iran, trump says after reports he was weighing strikes"
     ],
     "us": [
-      "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country",
       "board approves four of trump's controversial dc renovation projects",
       "watch: rose parade volunteers react to historic postponement due to weather",
       "why has the us banned chinese cars?",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
-      "louie pérez, co-founder of la bamba hitmakers los lobos, dies at 73"
+      "louie pérez, co-founder of la bamba hitmakers los lobos, dies at 73",
+      "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country"
     ],
     "chelsea": [
-      "transfer needs for the premier league's big six, ranked by urgency",
       "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-      "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso"
+      "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso",
+      "transfer needs for the premier league's big six, ranked by urgency"
     ],
     "football": [
-      "real madrid and man united agree deal for jj gabriel",
       "pochettino: man united must accept criticism from club's former stars",
       "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
       "as jj gabriel joins real madrid, how have other rising teen stars fared at bernabéu?",
       "why real madrid wanted man united's 16-year-old wonderkid jj gabriel",
-      "maresca on foden's lack of minutes at man city: 'it's a matter of time'"
+      "maresca on foden's lack of minutes at man city: 'it's a matter of time'",
+      "real madrid and man united agree deal for jj gabriel"
     ],
     "technology": [
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "trump signs legislation to ban chinese cars from us market",
       "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "google says cutting-edge ai code stolen in christmas hack",
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio"
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement"
     ],
     "business": [
-      "bet365 boss gets £276m payout but profits fall",
-      "from gucci to lululemon: how a boss's blunder can hurt a business",
       "why has the us banned chinese cars?",
       "energy bills rise for millions as price cap jumps by 26%",
       "trump raises us auto tariffs on canada in trade war escalation",
-      "trump signs legislation to ban chinese cars from us market"
+      "trump signs legislation to ban chinese cars from us market",
+      "bet365 boss gets £276m payout but profits fall",
+      "from gucci to lululemon: how a boss's blunder can hurt a business"
     ]
   },
   "_match_news_rotation": [
-    "transfer needs for the premier league's big six, ranked by urgency",
     "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-    "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso"
+    "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso",
+    "transfer needs for the premier league's big six, ranked by urgency"
   ],
   "_match_stats_rendered_at": "2027-01-01T17:30:29.126282+00:00"
 }
