@@ -222,7 +222,7 @@
         "losses": 11
       }
     ],
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "results": {
     "data": [
@@ -577,7 +577,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "roster": {
     "data": {
@@ -926,7 +926,7 @@
       "376481": "Estêvão",
       "401213": "Chizaram Ezenwata"
     },
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "chelsea": {
     "data": [
@@ -979,7 +979,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T12:00:25.520999+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "world": {
     "data": [
@@ -1002,6 +1002,12 @@
         "source": "BBC News"
       },
       {
+        "title": "In pictures: World rings in new year with spectacular celebrations",
+        "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T11:47:07+00:00",
+        "source": "BBC News"
+      },
+      {
         "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
         "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
         "published": "2027-01-01T11:03:29+00:00",
@@ -1012,15 +1018,9 @@
         "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
         "published": "2027-01-01T04:10:27+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T01:08:55+00:00",
-        "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T12:00:25.520999+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "us": {
     "data": [
@@ -1061,7 +1061,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T12:00:25.520999+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "technology": {
     "data": [
@@ -1102,7 +1102,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T12:00:25.520999+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "business": {
     "data": [
@@ -1143,7 +1143,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T12:00:25.520999+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "football": {
     "data": [
@@ -1156,35 +1156,35 @@
       {
         "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
         "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-        "published": "2027-01-01T04:13:31-05:00",
+        "published": "2027-01-01T05:09:06-05:00",
         "source": "ESPN"
       },
       {
         "title": "Real Madrid and Man United agree deal for JJ Gabriel",
         "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
-        "published": "2027-01-01T04:17:16-05:00",
+        "published": "2027-01-01T05:12:26-05:00",
         "source": "ESPN"
       },
       {
         "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
         "url": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
-        "published": "2027-01-01T04:17:16-05:00",
+        "published": "2027-01-01T05:12:26-05:00",
         "source": "ESPN"
       },
       {
         "title": "Madrid say Endrick set for surgery after breaking foot in training",
         "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
-        "published": "2027-01-01T04:17:16-05:00",
+        "published": "2027-01-01T05:12:26-05:00",
         "source": "ESPN"
       },
       {
         "title": "Pochettino: Man United still need signings despite easing relegation fears",
         "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-        "published": "2027-01-01T04:17:16-05:00",
+        "published": "2027-01-01T05:12:26-05:00",
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T10:00:35.421085+00:00"
+    "fetched": "2027-01-01T12:30:43.584816+00:00"
   },
   "_news_rotation": {
     "world": [
@@ -1193,56 +1193,56 @@
       "more than 40 dead and dozens missing in kashmir avalanche that buried village",
       "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country",
       "israeli strikes kill 13 palestinians in gaza, rescuers say",
-      "actor kiefer sutherland facing charges in alleged assault on uber driver"
+      "in pictures: world rings in new year with spectacular celebrations"
     ],
     "us": [
-      "watch: rose parade volunteers react to historic postponement due to weather",
       "why has the us banned chinese cars?",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "board approves trump's plan to remake dc park into pro-level golf course",
       "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country",
-      "trump signs legislation to ban chinese cars from us market"
+      "trump signs legislation to ban chinese cars from us market",
+      "watch: rose parade volunteers react to historic postponement due to weather"
     ],
     "chelsea": [
-      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "transfer needs for the premier league's big six, ranked by urgency",
-      "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?"
+      "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
+      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
     ],
     "football": [
-      "as jj gabriel joins real madrid, how have other rising teen stars fared at bernabéu?",
       "why real madrid wanted man united's 16-year-old wonderkid jj gabriel",
       "madrid say endrick set for surgery after breaking foot in training",
       "pochettino: man united still need signings despite easing relegation fears",
       "real madrid and man united agree deal for jj gabriel",
-      "haaland: i gave beckham a man city shirt, 'he wasn't too happy'"
+      "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
+      "as jj gabriel joins real madrid, how have other rising teen stars fared at bernabéu?"
     ],
     "technology": [
-      "trump signs legislation to ban chinese cars from us market",
-      "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
-      "snapchat owner agrees to pay up to $500m in us child safety settlement"
+      "snapchat owner agrees to pay up to $500m in us child safety settlement",
+      "trump signs legislation to ban chinese cars from us market",
+      "woolworths says cyber-attack cost the australian supermarket giant $647m"
     ],
     "business": [
       "trump signs legislation to ban chinese cars from us market",
-      "from gucci to lululemon: how a boss's blunder can hurt a business",
-      "trump raises us auto tariffs on canada in trade war escalation",
       "why has the us banned chinese cars?",
       "energy bills rise for millions as price cap jumps by 26%",
-      "bet365 boss gets £276m payout but profits fall"
+      "bet365 boss gets £276m payout but profits fall",
+      "from gucci to lululemon: how a boss's blunder can hurt a business",
+      "trump raises us auto tariffs on canada in trade war escalation"
     ]
   },
   "_match_news_rotation": [
-    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "transfer needs for the premier league's big six, ranked by urgency",
-    "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?"
+    "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
+    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
   ],
-  "_match_stats_rendered_at": "2027-01-01T10:30:24.634789+00:00"
+  "_match_stats_rendered_at": "2027-01-01T12:30:43.584816+00:00"
 }
