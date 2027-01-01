@@ -930,6 +930,12 @@
   "chelsea": {
     "data": [
       {
+        "title": "Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
+        "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+        "published": "2026-12-31T23:32:17Z",
+        "source": "ESPN"
+      },
+      {
         "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
         "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
         "published": "2026-12-31T11:38:30Z",
@@ -970,22 +976,16 @@
         "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
         "published": "2026-12-30T10:57:55Z",
         "source": "ESPN"
-      },
-      {
-        "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
-        "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
-        "published": "2026-12-29T20:45:07Z",
-        "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T23:30:20.839737+00:00"
+    "fetched": "2027-01-01T00:00:31.464016+00:00"
   },
   "world": {
     "data": [
       {
         "title": "Trump raises US auto tariffs on Canada in trade war escalation",
         "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T23:26:28+00:00",
+        "published": "2026-12-31T23:49:15+00:00",
         "source": "BBC News"
       },
       {
@@ -1019,7 +1019,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T23:30:20.839737+00:00"
+    "fetched": "2027-01-01T00:00:31.464016+00:00"
   },
   "us": {
     "data": [
@@ -1060,7 +1060,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T23:30:20.839737+00:00"
+    "fetched": "2027-01-01T00:00:31.464016+00:00"
   },
   "technology": {
     "data": [
@@ -1101,7 +1101,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T23:30:20.839737+00:00"
+    "fetched": "2027-01-01T00:00:31.464016+00:00"
   },
   "business": {
     "data": [
@@ -1142,7 +1142,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2026-12-31T23:30:20.839737+00:00"
+    "fetched": "2027-01-01T00:00:31.464016+00:00"
   },
   "football": {
     "data": [
@@ -1187,61 +1187,61 @@
   },
   "_news_rotation": {
     "world": [
-      "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes",
       "at least 31 dead and dozens missing after avalanche buries kashmir village",
       "'the toughest year for cubans' - bbc reports from havana",
       "russia and ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "trump says us working to get stranded americans out of cuba",
-      "trump raises us auto tariffs on canada in trade war escalation"
+      "trump raises us auto tariffs on canada in trade war escalation",
+      "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes"
     ],
     "us": [
-      "why has the us banned chinese cars?",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "trump says us working to get stranded americans out of cuba",
       "trump's latest plans to reshape washington face dramatic new year's eve vote",
       "trump signs legislation to ban chinese cars from us market",
-      "watch: rose parade volunteers react to historic postponement due to weather"
+      "watch: rose parade volunteers react to historic postponement due to weather",
+      "why has the us banned chinese cars?"
     ],
     "chelsea": [
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
-      "espn scoutcenter: chelsea midfield targets for january transfer window",
       "chelsea ban players and staff from fantasy premier league - sources",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-      "chelsea thump ipswich, moisés caicedo scores twice"
+      "chelsea thump ipswich, moisés caicedo scores twice",
+      "transfer rumors, news: chelsea eye move for oxford united's mo missanga"
     ],
     "football": [
-      "madrid say endrick set for surgery after breaking foot in training",
       "united wrongly given penalty at arsenal after 'exaggerated fall,' panel rules",
       "pochettino: man united still need signings despite easing relegation fears",
       "real madrid and man united agree deal for jj gabriel",
       "4 innovations to alter soccer's future: set piece focus, a movement equation, turning stats",
-      "haaland: i gave beckham a man city shirt, 'he wasn't too happy'"
+      "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
+      "madrid say endrick set for surgery after breaking foot in training"
     ],
     "technology": [
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "trump signs legislation to ban chinese cars from us market",
-      "google says cutting-edge ai code stolen in christmas hack"
+      "google says cutting-edge ai code stolen in christmas hack",
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "trump signs legislation to ban chinese cars from us market",
-      "from gucci to lululemon: how a boss's blunder can hurt a business",
       "why has the us banned chinese cars?",
       "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
       "household energy bills forecast to fall in spring - but by just 1%",
-      "bet365 boss gets £276m payout but profits fall"
+      "bet365 boss gets £276m payout but profits fall",
+      "trump signs legislation to ban chinese cars from us market",
+      "from gucci to lululemon: how a boss's blunder can hurt a business"
     ]
   },
   "_match_news_rotation": [
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "chelsea ban players and staff from fantasy premier league - sources",
-    "espn scoutcenter: chelsea midfield targets for january transfer window",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-    "chelsea thump ipswich, moisés caicedo scores twice"
+    "chelsea thump ipswich, moisés caicedo scores twice",
+    "transfer rumors, news: chelsea eye move for oxford united's mo missanga"
   ],
   "_match_stats_rendered_at": "2026-12-31T22:30:46.284821+00:00"
 }
