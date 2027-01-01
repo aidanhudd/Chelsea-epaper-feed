@@ -931,6 +931,18 @@
   "chelsea": {
     "data": [
       {
+        "title": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
+        "url": "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids",
+        "published": "2027-01-01T10:24:28Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+        "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+        "published": "2027-01-01T08:40:38Z",
+        "source": "ESPN"
+      },
+      {
         "title": "Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
         "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
         "published": "2026-12-31T23:32:17Z",
@@ -965,21 +977,9 @@
         "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
         "published": "2026-12-30T17:25:31Z",
         "source": "ESPN"
-      },
-      {
-        "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-        "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
-        "published": "2026-12-30T17:32:55Z",
-        "source": "ESPN"
-      },
-      {
-        "title": "January transfer window preview: What do Europe's big clubs need?",
-        "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-        "published": "2026-12-30T10:57:55Z",
-        "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T11:00:23.630322+00:00"
   },
   "world": {
     "data": [
@@ -1002,15 +1002,15 @@
         "source": "BBC News"
       },
       {
-        "title": "'The toughest year for Cubans' - BBC reports from Havana",
-        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T21:09:02+00:00",
+        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T10:41:37+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T02:52:11+00:00",
+        "title": "'The toughest year for Cubans' - BBC reports from Havana",
+        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T21:09:02+00:00",
         "source": "BBC News"
       },
       {
@@ -1020,14 +1020,14 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T11:00:23.630322+00:00"
   },
   "us": {
     "data": [
       {
-        "title": "US working to get stranded Americans out of Cuba, Trump says",
+        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
         "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T10:08:20+00:00",
+        "published": "2027-01-01T10:41:37+00:00",
         "source": "BBC News"
       },
       {
@@ -1061,7 +1061,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T11:00:23.630322+00:00"
   },
   "technology": {
     "data": [
@@ -1102,14 +1102,14 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T11:00:23.630322+00:00"
   },
   "business": {
     "data": [
       {
         "title": "Energy bills rise for millions as price cap jumps by 26%",
         "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T09:24:42+00:00",
+        "published": "2027-01-01T10:43:50+00:00",
         "source": "BBC News"
       },
       {
@@ -1143,7 +1143,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T10:30:24.634789+00:00"
+    "fetched": "2027-01-01T11:00:23.630322+00:00"
   },
   "football": {
     "data": [
@@ -1191,49 +1191,47 @@
       "'the toughest year for cubans' - bbc reports from havana",
       "actor kiefer sutherland facing charges in alleged assault on uber driver",
       "'nothing imminent' planned against iran, trump says after reports he was weighing strikes",
-      "tornado hits la as powerful storm upends california new year celebrations",
       "trump raises us auto tariffs on canada in trade war escalation",
-      "more than 40 dead and dozens missing in kashmir avalanche that buried village"
+      "more than 40 dead and dozens missing in kashmir avalanche that buried village",
+      "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country"
     ],
     "us": [
-      "board approves trump's plan to remake dc park into pro-level golf course",
       "trump signs legislation to ban chinese cars from us market",
       "watch: rose parade volunteers react to historic postponement due to weather",
       "why has the us banned chinese cars?",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
-      "us working to get stranded americans out of cuba, trump says"
+      "board approves trump's plan to remake dc park into pro-level golf course"
     ],
     "chelsea": [
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-      "chelsea thump ipswich, moisés caicedo scores twice",
-      "chelsea ban players and staff from fantasy premier league - sources"
+      "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?"
     ],
     "football": [
-      "pochettino: man united still need signings despite easing relegation fears",
       "real madrid and man united agree deal for jj gabriel",
       "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
       "as jj gabriel joins real madrid, how have other rising teen stars fared at bernabéu?",
       "why real madrid wanted man united's 16-year-old wonderkid jj gabriel",
-      "madrid say endrick set for surgery after breaking foot in training"
+      "madrid say endrick set for surgery after breaking foot in training",
+      "pochettino: man united still need signings despite easing relegation fears"
     ],
     "technology": [
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "trump signs legislation to ban chinese cars from us market",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement",
+      "woolworths says cyber-attack cost the australian supermarket giant $647m"
     ],
     "business": [
-      "trump signs legislation to ban chinese cars from us market",
-      "from gucci to lululemon: how a boss's blunder can hurt a business",
       "trump raises us auto tariffs on canada in trade war escalation",
       "why has the us banned chinese cars?",
       "energy bills rise for millions as price cap jumps by 26%",
-      "bet365 boss gets £276m payout but profits fall"
+      "bet365 boss gets £276m payout but profits fall",
+      "trump signs legislation to ban chinese cars from us market",
+      "from gucci to lululemon: how a boss's blunder can hurt a business"
     ]
   },
   "_match_news_rotation": [
@@ -1241,8 +1239,7 @@
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
-    "chelsea thump ipswich, moisés caicedo scores twice",
-    "chelsea ban players and staff from fantasy premier league - sources"
+    "transfer needs for the premier league's big six, ranked by urgency"
   ],
   "_match_stats_rendered_at": "2027-01-01T10:30:24.634789+00:00"
 }
