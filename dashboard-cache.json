@@ -222,7 +222,7 @@
         "losses": 11
       }
     ],
-    "fetched": "2026-12-31T22:30:46.284821+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "results": {
     "data": [
@@ -577,7 +577,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2026-12-31T22:30:46.284821+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2026-12-31T22:30:46.284821+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2026-12-31T22:30:46.284821+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "roster": {
     "data": {
@@ -925,7 +925,7 @@
       "376481": "Estêvão",
       "401213": "Chizaram Ezenwata"
     },
-    "fetched": "2026-12-31T22:30:46.284821+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "chelsea": {
     "data": [
@@ -978,7 +978,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T00:30:20.754218+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "world": {
     "data": [
@@ -1019,7 +1019,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T00:30:20.754218+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "us": {
     "data": [
@@ -1060,7 +1060,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T00:30:20.754218+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "technology": {
     "data": [
@@ -1101,7 +1101,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T00:30:20.754218+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "business": {
     "data": [
@@ -1142,106 +1142,105 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T00:30:20.754218+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "football": {
     "data": [
       {
-        "title": "4 innovations to alter soccer's future: Set piece focus, a movement equation, turning stats",
-        "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league",
-        "published": "2026-12-31T07:50:49-05:00",
+        "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+        "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+        "published": "2026-12-31T18:00:50-05:00",
+        "source": "ESPN"
+      },
+      {
+        "title": "VAR review: Why was Newcastle's Burn sent off with two balls on the pitch?",
+        "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology",
+        "published": "2026-12-31T18:00:50-05:00",
         "source": "ESPN"
       },
       {
         "title": "Real Madrid and Man United agree deal for JJ Gabriel",
         "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
-        "published": "2026-12-31T14:33:20-05:00",
+        "published": "2026-12-31T18:00:26-05:00",
         "source": "ESPN"
       },
       {
         "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
         "url": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
-        "published": "2026-12-31T14:33:21-05:00",
+        "published": "2026-12-31T18:00:26-05:00",
         "source": "ESPN"
       },
       {
         "title": "Madrid say Endrick set for surgery after breaking foot in training",
         "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
-        "published": "2026-12-31T14:33:21-05:00",
+        "published": "2026-12-31T18:00:26-05:00",
         "source": "ESPN"
       },
       {
         "title": "Pochettino: Man United still need signings despite easing relegation fears",
         "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-        "published": "2026-12-31T14:33:21-05:00",
-        "source": "ESPN"
-      },
-      {
-        "title": "United wrongly given penalty at Arsenal after 'exaggerated fall,' panel rules",
-        "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
-        "published": "2026-12-31T14:33:21-05:00",
+        "published": "2026-12-31T18:00:26-05:00",
         "source": "ESPN"
       }
     ],
-    "fetched": "2026-12-31T22:30:46.284821+00:00"
+    "fetched": "2027-01-01T01:00:41.293416+00:00"
   },
   "_news_rotation": {
     "world": [
-      "'the toughest year for cubans' - bbc reports from havana",
       "russia and ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "trump says us working to get stranded americans out of cuba",
       "trump raises us auto tariffs on canada in trade war escalation",
       "iran warns it is 'locked and loaded', as trump reportedly weighs major us strikes",
-      "at least 31 dead and dozens missing after avalanche buries kashmir village"
+      "at least 31 dead and dozens missing after avalanche buries kashmir village",
+      "'the toughest year for cubans' - bbc reports from havana"
     ],
     "us": [
-      "trump says us working to get stranded americans out of cuba",
       "trump's latest plans to reshape washington face dramatic new year's eve vote",
       "trump signs legislation to ban chinese cars from us market",
       "watch: rose parade volunteers react to historic postponement due to weather",
       "why has the us banned chinese cars?",
-      "cubans tell bbc in havana they want lives to improve but question whether us strikes will help"
+      "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
+      "trump says us working to get stranded americans out of cuba"
     ],
     "chelsea": [
-      "chelsea ban players and staff from fantasy premier league - sources",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "chelsea thump ipswich, moisés caicedo scores twice",
       "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
-      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
+      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
+      "chelsea ban players and staff from fantasy premier league - sources"
     ],
     "football": [
       "pochettino: man united still need signings despite easing relegation fears",
       "real madrid and man united agree deal for jj gabriel",
-      "4 innovations to alter soccer's future: set piece focus, a movement equation, turning stats",
       "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
       "madrid say endrick set for surgery after breaking foot in training",
-      "united wrongly given penalty at arsenal after 'exaggerated fall,' panel rules"
+      "espn's premier league midseason awards: best players, worst signings, more"
     ],
     "technology": [
-      "trump signs legislation to ban chinese cars from us market",
-      "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
-      "woolworths says cyber-attack cost the australian supermarket giant $647m"
+      "woolworths says cyber-attack cost the australian supermarket giant $647m",
+      "trump signs legislation to ban chinese cars from us market",
+      "google says cutting-edge ai code stolen in christmas hack"
     ],
     "business": [
-      "household energy bills forecast to fall in spring - but by just 1%",
-      "bet365 boss gets £276m payout but profits fall",
       "trump signs legislation to ban chinese cars from us market",
       "from gucci to lululemon: how a boss's blunder can hurt a business",
       "why has the us banned chinese cars?",
-      "rising costs and fears of blackouts: inside the battle to keep britain's lights on"
+      "rising costs and fears of blackouts: inside the battle to keep britain's lights on",
+      "household energy bills forecast to fall in spring - but by just 1%",
+      "bet365 boss gets £276m payout but profits fall"
     ]
   },
   "_match_news_rotation": [
-    "chelsea ban players and staff from fantasy premier league - sources",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "chelsea thump ipswich, moisés caicedo scores twice",
     "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
-    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
+    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
+    "chelsea ban players and staff from fantasy premier league - sources"
   ],
-  "_match_stats_rendered_at": "2026-12-31T22:30:46.284821+00:00"
+  "_match_stats_rendered_at": "2027-01-01T01:00:41.293416+00:00"
 }
