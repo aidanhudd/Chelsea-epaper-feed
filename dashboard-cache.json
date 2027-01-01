@@ -979,7 +979,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T15:00:28.392723+00:00"
+    "fetched": "2027-01-01T15:30:40.428955+00:00"
   },
   "world": {
     "data": [
@@ -1020,7 +1020,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T15:00:28.392723+00:00"
+    "fetched": "2027-01-01T15:30:40.428955+00:00"
   },
   "us": {
     "data": [
@@ -1043,9 +1043,9 @@
         "source": "BBC News"
       },
       {
-        "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+        "title": "Board approves four of Trump's controversial DC renovation projects",
         "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T01:46:16+00:00",
+        "published": "2027-01-01T15:02:17+00:00",
         "source": "BBC News"
       },
       {
@@ -1061,7 +1061,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T15:00:28.392723+00:00"
+    "fetched": "2027-01-01T15:30:40.428955+00:00"
   },
   "technology": {
     "data": [
@@ -1102,7 +1102,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T15:00:28.392723+00:00"
+    "fetched": "2027-01-01T15:30:40.428955+00:00"
   },
   "business": {
     "data": [
@@ -1143,7 +1143,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T15:00:28.392723+00:00"
+    "fetched": "2027-01-01T15:30:40.428955+00:00"
   },
   "football": {
     "data": [
@@ -1160,89 +1160,89 @@
         "source": "ESPN"
       },
       {
+        "title": "Pochettino: Man United must accept criticism from club's former stars",
+        "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino",
+        "published": "2027-01-01T09:02:30-05:00",
+        "source": "ESPN"
+      },
+      {
         "title": "Real Madrid and Man United agree deal for JJ Gabriel",
         "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
-        "published": "2027-01-01T08:33:29-05:00",
+        "published": "2027-01-01T09:02:30-05:00",
         "source": "ESPN"
       },
       {
         "title": "Maresca on Foden's lack of minutes at Man City: 'It's a matter of time'",
         "url": "https://www.espn.com/soccer/story/_/id/50937519/enzo-maresca-phil-foden-minutes-manchester-city",
-        "published": "2027-01-01T08:33:29-05:00",
+        "published": "2027-01-01T09:02:30-05:00",
         "source": "ESPN"
       },
       {
         "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
         "url": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
-        "published": "2027-01-01T08:33:29-05:00",
-        "source": "ESPN"
-      },
-      {
-        "title": "Chiesa could still leave Liverpool despite key goal - Iraola",
-        "url": "https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave",
-        "published": "2027-01-01T08:33:29-05:00",
+        "published": "2027-01-01T09:02:30-05:00",
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T14:00:36.658120+00:00"
+    "fetched": "2027-01-01T15:30:40.428955+00:00"
   },
   "_news_rotation": {
     "world": [
-      "in pictures: world rings in new year with spectacular celebrations",
       "'nothing imminent' planned against iran, trump says after reports he was weighing strikes",
       "news of kashmir avalanche did not reach outside world for days, locals tell bbc",
       "trump raises us auto tariffs on canada in trade war escalation",
       "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country",
-      "israeli strikes kill 13 palestinians in gaza, rescuers say"
+      "israeli strikes kill 13 palestinians in gaza, rescuers say",
+      "in pictures: world rings in new year with spectacular celebrations"
     ],
     "us": [
       "watch: rose parade volunteers react to historic postponement due to weather",
       "why has the us banned chinese cars?",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
-      "board approves trump's plan to remake dc park into pro-level golf course",
       "louie pérez, co-founder of la bamba hitmakers los lobos, dies at 73",
-      "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country"
+      "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country",
+      "board approves four of trump's controversial dc renovation projects"
     ],
     "chelsea": [
-      "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso",
-      "transfer needs for the premier league's big six, ranked by urgency"
+      "transfer needs for the premier league's big six, ranked by urgency",
+      "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?"
     ],
     "football": [
       "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
       "as jj gabriel joins real madrid, how have other rising teen stars fared at bernabéu?",
       "why real madrid wanted man united's 16-year-old wonderkid jj gabriel",
       "maresca on foden's lack of minutes at man city: 'it's a matter of time'",
-      "chiesa could still leave liverpool despite key goal - iraola",
-      "real madrid and man united agree deal for jj gabriel"
+      "real madrid and man united agree deal for jj gabriel",
+      "pochettino: man united must accept criticism from club's former stars"
     ],
     "technology": [
-      "trump signs legislation to ban chinese cars from us market",
-      "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "google says cutting-edge ai code stolen in christmas hack",
       "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
-      "snapchat owner agrees to pay up to $500m in us child safety settlement"
+      "snapchat owner agrees to pay up to $500m in us child safety settlement",
+      "trump signs legislation to ban chinese cars from us market",
+      "woolworths says cyber-attack cost the australian supermarket giant $647m"
     ],
     "business": [
-      "from gucci to lululemon: how a boss's blunder can hurt a business",
-      "energy bills rise for millions as price cap jumps by 26%",
       "trump raises us auto tariffs on canada in trade war escalation",
       "trump signs legislation to ban chinese cars from us market",
       "why has the us banned chinese cars?",
-      "bet365 boss gets £276m payout but profits fall"
+      "bet365 boss gets £276m payout but profits fall",
+      "from gucci to lululemon: how a boss's blunder can hurt a business",
+      "energy bills rise for millions as price cap jumps by 26%"
     ]
   },
   "_match_news_rotation": [
-    "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso",
-    "transfer needs for the premier league's big six, ranked by urgency"
+    "transfer needs for the premier league's big six, ranked by urgency",
+    "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?"
   ],
   "_match_stats_rendered_at": "2027-01-01T15:00:28.392723+00:00"
 }
