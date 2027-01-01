@@ -222,7 +222,7 @@
         "losses": 11
       }
     ],
-    "fetched": "2027-01-01T03:30:39.949937+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "results": {
     "data": [
@@ -577,7 +577,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2027-01-01T03:30:39.949937+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2027-01-01T03:30:39.949937+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2027-01-01T03:30:39.949937+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "roster": {
     "data": {
@@ -926,7 +926,7 @@
       "376481": "Estêvão",
       "401213": "Chizaram Ezenwata"
     },
-    "fetched": "2027-01-01T03:30:39.949937+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "chelsea": {
     "data": [
@@ -979,7 +979,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-01T05:30:20.524860+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "world": {
     "data": [
@@ -1020,7 +1020,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T05:30:20.524860+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "us": {
     "data": [
@@ -1061,7 +1061,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T05:30:20.524860+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "technology": {
     "data": [
@@ -1102,7 +1102,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T05:30:20.524860+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "business": {
     "data": [
@@ -1143,7 +1143,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-01T05:30:20.524860+00:00"
+    "fetched": "2027-01-01T06:00:29.914577+00:00"
   },
   "football": {
     "data": [
@@ -1188,61 +1188,61 @@
   },
   "_news_rotation": {
     "world": [
-      "tornado hits la as powerful storm upends california new year celebrations",
       "trump says us working to get stranded americans out of cuba",
       "trump raises us auto tariffs on canada in trade war escalation",
       "'the toughest year for cubans' - bbc reports from havana",
       "actor kiefer sutherland facing charges in alleged assault on uber driver",
-      "at least 60 dead after avalanche buries kashmir village"
+      "at least 60 dead after avalanche buries kashmir village",
+      "tornado hits la as powerful storm upends california new year celebrations"
     ],
     "us": [
-      "watch: rose parade volunteers react to historic postponement due to weather",
       "why has the us banned chinese cars?",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "trump says us working to get stranded americans out of cuba",
       "board approves trump's plan to remake dc park into pro-level golf course",
-      "trump signs legislation to ban chinese cars from us market"
+      "trump signs legislation to ban chinese cars from us market",
+      "watch: rose parade volunteers react to historic postponement due to weather"
     ],
     "chelsea": [
-      "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "chelsea thump ipswich, moisés caicedo scores twice",
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "chelsea ban players and staff from fantasy premier league - sources",
       "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
-      "transfer rumors, news: chelsea eye move for oxford united's mo missanga"
+      "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
+      "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea"
     ],
     "football": [
-      "haaland: i gave beckham a man city shirt, 'he wasn't too happy'",
       "usmnt's 2026 in review: a world cup at home, pochettino departs, new wave arrives",
       "united wrongly given penalty at arsenal after 'exaggerated fall,' panel rules",
       "madrid say endrick set for surgery after breaking foot in training",
       "pochettino: man united still need signings despite easing relegation fears",
-      "real madrid and man united agree deal for jj gabriel"
+      "real madrid and man united agree deal for jj gabriel",
+      "haaland: i gave beckham a man city shirt, 'he wasn't too happy'"
     ],
     "technology": [
-      "trump signs legislation to ban chinese cars from us market",
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "google says cutting-edge ai code stolen in christmas hack",
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio"
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "trump signs legislation to ban chinese cars from us market",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027"
     ],
     "business": [
-      "from gucci to lululemon: how a boss's blunder can hurt a business",
-      "why has the us banned chinese cars?",
       "trump raises us auto tariffs on canada in trade war escalation",
       "trump signs legislation to ban chinese cars from us market",
       "household energy bills forecast to fall in spring - but by just 1%",
-      "bet365 boss gets £276m payout but profits fall"
+      "bet365 boss gets £276m payout but profits fall",
+      "from gucci to lululemon: how a boss's blunder can hurt a business",
+      "why has the us banned chinese cars?"
     ]
   },
   "_match_news_rotation": [
-    "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "chelsea thump ipswich, moisés caicedo scores twice",
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "chelsea ban players and staff from fantasy premier league - sources",
     "transfer rumors, news: several premier league clubs eye move for zaïre-emery",
-    "transfer rumors, news: chelsea eye move for oxford united's mo missanga"
+    "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
+    "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea"
   ],
-  "_match_stats_rendered_at": "2027-01-01T03:30:39.949937+00:00"
+  "_match_stats_rendered_at": "2027-01-01T06:00:29.914577+00:00"
 }
