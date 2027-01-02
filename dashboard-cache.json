@@ -13,26 +13,26 @@
         "losses": 1
       },
       {
+        "id": "331",
+        "team": "Brighton & Hove Albion",
+        "rank": 2,
+        "points": 37,
+        "gamesPlayed": 19,
+        "pointDifferential": 27,
+        "wins": 11,
+        "ties": 4,
+        "losses": 4
+      },
+      {
         "id": "382",
         "team": "Manchester City",
-        "rank": 2,
+        "rank": 3,
         "points": 35,
         "gamesPlayed": 18,
         "pointDifferential": 12,
         "wins": 10,
         "ties": 5,
         "losses": 3
-      },
-      {
-        "id": "331",
-        "team": "Brighton & Hove Albion",
-        "rank": 3,
-        "points": 34,
-        "gamesPlayed": 18,
-        "pointDifferential": 25,
-        "wins": 10,
-        "ties": 4,
-        "losses": 4
       },
       {
         "id": "357",
@@ -156,26 +156,26 @@
         "losses": 8
       },
       {
-        "id": "360",
-        "team": "Manchester United",
-        "rank": 15,
-        "points": 17,
-        "gamesPlayed": 18,
-        "pointDifferential": -10,
-        "wins": 4,
-        "ties": 5,
-        "losses": 9
-      },
-      {
         "id": "366",
         "team": "Sunderland",
-        "rank": 16,
+        "rank": 15,
         "points": 17,
         "gamesPlayed": 18,
         "pointDifferential": -11,
         "wins": 4,
         "ties": 5,
         "losses": 9
+      },
+      {
+        "id": "360",
+        "team": "Manchester United",
+        "rank": 16,
+        "points": 17,
+        "gamesPlayed": 19,
+        "pointDifferential": -12,
+        "wins": 4,
+        "ties": 5,
+        "losses": 10
       },
       {
         "id": "388",
@@ -222,7 +222,7 @@
         "losses": 11
       }
     ],
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "results": {
     "data": [
@@ -577,7 +577,7 @@
         "venue": "Kai Tak Sports Park"
       }
     ],
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "fixtures": {
     "data": [
@@ -876,7 +876,7 @@
         "venue": "Stamford Bridge"
       }
     ],
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "leaders": {
     "data": {
@@ -889,7 +889,7 @@
         "value": 5.0
       }
     },
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "roster": {
     "data": {
@@ -926,7 +926,7 @@
       "376481": "Estêvão",
       "401213": "Chizaram Ezenwata"
     },
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "chelsea": {
     "data": [
@@ -979,7 +979,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-02T16:00:27.132663+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "world": {
     "data": [
@@ -992,7 +992,7 @@
       {
         "title": "What we know about US and Israel's latest strikes on Iran",
         "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-02T14:05:09+00:00",
+        "published": "2027-01-02T16:21:30+00:00",
         "source": "BBC News"
       },
       {
@@ -1020,7 +1020,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-02T16:00:27.132663+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "us": {
     "data": [
@@ -1033,7 +1033,7 @@
       {
         "title": "What we know about US and Israel's latest strikes on Iran",
         "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-02T14:05:09+00:00",
+        "published": "2027-01-02T16:21:30+00:00",
         "source": "BBC News"
       },
       {
@@ -1061,7 +1061,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-02T16:00:27.132663+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "technology": {
     "data": [
@@ -1102,7 +1102,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-02T16:00:27.132663+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "business": {
     "data": [
@@ -1143,7 +1143,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-02T16:00:27.132663+00:00"
+    "fetched": "2027-01-02T16:30:21.472063+00:00"
   },
   "football": {
     "data": [
@@ -1188,61 +1188,61 @@
   },
   "_news_rotation": {
     "world": [
-      "myanmar rings in new year with rain, the biggest k-pop act to perform since the coup",
       "jeremy bowen: successful wars have clear strategic objectives - this one hasn't",
       "what is the 'mother of all bombs' and how powerful is this us weapon?",
       "cuba says drones targeted in us strikes were for defensive use",
       "israeli attacks kill 20 palestinians in gaza, medics and witnesses say",
-      "what we know about us and israel's latest strikes on iran"
+      "what we know about us and israel's latest strikes on iran",
+      "myanmar rings in new year with rain, the biggest k-pop act to perform since the coup"
     ],
     "us": [
-      "what we know about us and israel's latest strikes on iran",
       "'elbows up': how carney's canada is pushing back against trump",
       "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country",
       "rose bowl halted for first time as tornado and heavy rain slam la",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
-      "analysis: trump reignites iran war and readies for fight with congress"
+      "analysis: trump reignites iran war and readies for fight with congress",
+      "what we know about us and israel's latest strikes on iran"
     ],
     "chelsea": [
-      "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
       "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
       "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso",
       "transfer needs for the premier league's big six, ranked by urgency",
       "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
-      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
+      "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
+      "transfer rumors, news: chelsea eye move for oxford united's mo missanga"
     ],
     "football": [
-      "ronaldo, al nassr suffer title setback with al hilal loss; star subbed off",
       "live updates: brighton, man united playing out thriller",
       "mourinho rules out vinícius exit, opens door to jj gabriel first-team role",
       "ex-liverpool, madrid boss benítez makes surprise return as ipswich manager",
       "uswnt prospect ascanio signs for ol lyonnes in 'dream' move",
-      "sundowns striker sales dies aged 24 after head injury in training"
+      "sundowns striker sales dies aged 24 after head injury in training",
+      "ronaldo, al nassr suffer title setback with al hilal loss; star subbed off"
     ],
     "technology": [
-      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
-      "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "trump signs legislation to ban chinese cars from us market",
       "woolworths says cyber-attack cost the australian supermarket giant $647m",
       "google says cutting-edge ai code stolen in christmas hack",
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio"
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
+      "snapchat owner agrees to pay up to $500m in us child safety settlement"
     ],
     "business": [
-      "middle east conflict could tip world closer to recession, economist warns",
-      "how pepsi lost its fizz in the soda wars",
       "from gucci to lululemon: how a boss's blunder can hurt a business",
       "why has the us banned chinese cars?",
       "energy bills rise for millions as price cap jumps by 26%",
-      "trump raises us auto tariffs on canada in trade war escalation"
+      "trump raises us auto tariffs on canada in trade war escalation",
+      "middle east conflict could tip world closer to recession, economist warns",
+      "how pepsi lost its fizz in the soda wars"
     ]
   },
   "_match_news_rotation": [
-    "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
     "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
     "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso",
     "transfer needs for the premier league's big six, ranked by urgency",
     "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
-    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut"
+    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
+    "transfer rumors, news: chelsea eye move for oxford united's mo missanga"
   ],
-  "_match_stats_rendered_at": "2027-01-02T14:00:41.888765+00:00"
+  "_match_stats_rendered_at": "2027-01-02T16:30:21.472063+00:00"
 }
