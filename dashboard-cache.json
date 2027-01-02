@@ -979,7 +979,7 @@
         "source": "ESPN"
       }
     ],
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T14:30:21.972687+00:00"
   },
   "world": {
     "data": [
@@ -992,13 +992,13 @@
       {
         "title": "What we know about US and Israel's latest strikes on Iran",
         "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-02T13:36:05+00:00",
+        "published": "2027-01-02T14:05:09+00:00",
         "source": "BBC News"
       },
       {
-        "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-        "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-02T06:53:12+00:00",
+        "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+        "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-02T13:42:07+00:00",
         "source": "BBC News"
       },
       {
@@ -1020,7 +1020,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T14:30:21.972687+00:00"
   },
   "us": {
     "data": [
@@ -1033,7 +1033,7 @@
       {
         "title": "What we know about US and Israel's latest strikes on Iran",
         "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-02T13:36:05+00:00",
+        "published": "2027-01-02T14:05:09+00:00",
         "source": "BBC News"
       },
       {
@@ -1061,7 +1061,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T14:30:21.972687+00:00"
   },
   "technology": {
     "data": [
@@ -1102,7 +1102,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T14:30:21.972687+00:00"
   },
   "business": {
     "data": [
@@ -1143,7 +1143,7 @@
         "source": "BBC News"
       }
     ],
-    "fetched": "2027-01-02T14:00:41.888765+00:00"
+    "fetched": "2027-01-02T14:30:21.972687+00:00"
   },
   "football": {
     "data": [
@@ -1188,57 +1188,58 @@
   },
   "_news_rotation": {
     "world": [
-      "watch: moment strikes hit iran, sending clouds of smoke into sky",
       "israeli attacks kill 20 palestinians in gaza, medics and witnesses say",
       "what we know about us and israel's latest strikes on iran",
       "myanmar rings in new year with rain, the biggest k-pop act to perform since the coup",
-      "jeremy bowen: successful wars have clear strategic objectives - this one hasn't"
+      "jeremy bowen: successful wars have clear strategic objectives - this one hasn't",
+      "what is the 'mother of all bombs' and how powerful is this us weapon?"
     ],
     "us": [
-      "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country",
       "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
       "analysis: trump reignites iran war and readies for fight with congress",
       "what we know about us and israel's latest strikes on iran",
       "rose bowl halted for first time ever as tornado and heavy rain slam los angeles",
-      "'elbows up': how carney's canada is pushing back against trump"
+      "'elbows up': how carney's canada is pushing back against trump",
+      "raúl castro says cuba will 'overcome obstacles' as trump says castros could leave country"
     ],
     "chelsea": [
-      "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso",
       "transfer needs for the premier league's big six, ranked by urgency",
       "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
       "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
       "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
-      "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea"
+      "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
+      "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso"
     ],
     "football": [
       "sundowns striker sales dies aged 24 after head injury in training",
       "ronaldo, al nassr suffer title setback with al hilal loss; star subbed off",
-      "live updates: brighton, man united playing out thriller"
+      "live updates: brighton, man united playing out thriller",
+      "mourinho rules out vinícius exit, opens door to jj gabriel first-team role"
     ],
     "technology": [
-      "google says cutting-edge ai code stolen in christmas hack",
-      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "vr glasses, new xbox and 116-inch tvs - five gadgets to look out for in 2027",
       "snapchat owner agrees to pay up to $500m in us child safety settlement",
       "trump signs legislation to ban chinese cars from us market",
-      "woolworths says cyber-attack cost the australian supermarket giant $647m"
+      "woolworths says cyber-attack cost the australian supermarket giant $647m",
+      "google says cutting-edge ai code stolen in christmas hack",
+      "meta ai boss apologises for using slur and calling humans 'stupid' in leaked audio"
     ],
     "business": [
-      "energy bills rise for millions as price cap jumps by 26%",
-      "trump raises us auto tariffs on canada in trade war escalation",
       "middle east conflict could tip world closer to recession, economist warns",
       "how pepsi lost its fizz in the soda wars",
       "from gucci to lululemon: how a boss's blunder can hurt a business",
-      "why has the us banned chinese cars?"
+      "why has the us banned chinese cars?",
+      "energy bills rise for millions as price cap jumps by 26%",
+      "trump raises us auto tariffs on canada in trade war escalation"
     ]
   },
   "_match_news_rotation": [
-    "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso",
     "transfer needs for the premier league's big six, ranked by urgency",
     "where will chelsea's chizaram ezenwata fall amongst nigeria's premier league wonderkids?",
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
     "transfer rumors, news: chelsea eye move for oxford united's mo missanga",
-    "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea"
+    "xabi alonso praises 'massive impact' of morgan rogers since arrival at chelsea",
+    "wesley fofana apology 'important,' chelsea exit ruled out - xabi alonso"
   ],
   "_match_stats_rendered_at": "2027-01-02T14:00:41.888765+00:00"
 }
